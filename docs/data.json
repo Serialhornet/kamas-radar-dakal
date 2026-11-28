@@ -1,6 +1,6 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-11-28T10:35:06.203369+00:00",
+  "updated_at": "2026-11-28T21:46:44.854308+00:00",
   "items": [
     {
       "id": "iCac7MB9nrc",
@@ -9,7 +9,7 @@
       "channel": "Pilougah",
       "date": "2026-11-22T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=iCac7MB9nrc",
-      "views": 974,
+      "views": 986,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -48,7 +48,56 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 112.3,
+      "score": 111.6,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "qacb1qwTeMU",
+      "title": "LE meilleur moyen d'XP l'élevage - jour 16 à partir de RIEN #dofus #dofusunity",
+      "description": "Pas mal d'xp et un peu de kamas bruts qui vont avec! Tu l'avais déjà celle là? Sur mon élevage multicompte j'ai bourriné avec ...",
+      "channel": "Rocherena",
+      "date": "2026-11-28T15:44:44Z",
+      "url": "https://www.youtube.com/watch?v=qacb1qwTeMU",
+      "views": 62,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 61,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Pas mal d'xp et un peu de kamas bruts qui vont avec! Tu l'avais déjà celle là? Sur mon élevage multicompte j'ai bourriné avec ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 0,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 83.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -58,7 +107,7 @@
       "channel": "TwistFizz",
       "date": "2026-11-15T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=g6SHjam9Huc",
-      "views": 1849,
+      "views": 1857,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -99,56 +148,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 82.9,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "k06RH-3Gfv0",
-      "title": "Cuantas KAMAS se gastan en subir MANITAS del nivel 1 al 200? 💰 #dofus3 #gaming",
-      "description": "Que oficio les gustaría ver con este mismo formato? REDES SOCIALES ⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇ Twitch ...",
-      "channel": "Layy",
-      "date": "2026-11-27T16:35:48Z",
-      "url": "https://www.youtube.com/watch?v=k06RH-3Gfv0",
-      "views": 2548,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "court",
-      "source_type": "video",
-      "langue": "es-419",
-      "duration_seconds": 180,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Que oficio les gustaría ver con este mismo formato? REDES SOCIALES ⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇ Twitch ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "es-419",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 9,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 80.3,
+      "score": 82.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -197,48 +197,46 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 79.9,
+      "score": 79.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
-      "id": "7IDWyARMV18",
-      "title": "Les MEILLEURS ALMANAX en DÉCEMBRE sur DOFUS ?!",
-      "description": "Quels sont les MEILLEURS ALMANAX en décembre 2026 sur DOFUS Unity ? Entre les économies sur les crafts, les bonus ...",
-      "channel": "Tenmalexis",
-      "date": "2026-11-27T17:00:16Z",
-      "url": "https://www.youtube.com/watch?v=7IDWyARMV18",
-      "views": 2127,
+      "id": "k06RH-3Gfv0",
+      "title": "Cuantas KAMAS se gastan en subir MANITAS del nivel 1 al 200? 💰 #dofus3 #gaming",
+      "description": "Que oficio les gustaría ver con este mismo formato? REDES SOCIALES ⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇ Twitch ...",
+      "channel": "Layy",
+      "date": "2026-11-27T16:35:48Z",
+      "url": "https://www.youtube.com/watch?v=k06RH-3Gfv0",
+      "views": 3235,
       "source": "YouTube",
       "source_platform": "youtube",
-      "source_format": "video",
+      "source_format": "court",
       "source_type": "video",
-      "langue": "fr",
-      "duration_seconds": 515,
+      "langue": "es-419",
+      "duration_seconds": 180,
       "detail": {
         "categorie": "Astuces kamas",
-        "resume_source": "Quels sont les MEILLEURS ALMANAX en décembre 2026 sur DOFUS Unity ? Entre les économies sur les crafts, les bonus ...",
+        "resume_source": "Que oficio les gustaría ver con este mismo formato? REDES SOCIALES ⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇ Twitch ...",
         "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
         "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
         "budget": "Inconnu; verifier les prix sur Dakal.",
         "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
         "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr",
+        "langue": "es-419",
         "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
       },
       "monocompte": false,
       "commentaires": {
         "status": "echantillon",
-        "analysed": 3,
+        "analysed": 10,
         "signals": {
           "attention": {
             "count": 0,
             "examples": []
           },
           "prix": {
-            "count": 1,
-            "examples": [
-              "📅 Quel ALMANAX comptes-tu rentabiliser en décembre ? Entre les bonus métiers, les économies sur les crafts et les opportunités à plusieurs millions de kamas, il y a de quoi bien terminer l'année ! Dis-moi en commentaire quels investissements tu comptes faire et sur quel serveur tu joues ! 👇 Soutiens mon contenu avec le code créateur TENMA sur la bo"
-            ]
+            "count": 0,
+            "examples": []
           },
           "confirmation": {
             "count": 0,
@@ -248,7 +246,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 76.8,
+      "score": 78.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -258,7 +256,7 @@
       "channel": "Radgeur",
       "date": "2026-11-23T16:00:21Z",
       "url": "https://www.youtube.com/watch?v=Y-iu78tP0jQ",
-      "views": 1557,
+      "views": 1558,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -297,7 +295,56 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 75.3,
+      "score": 74.6,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "le46_In6oOw",
+      "title": "Dofus la mejor guía de Kamas 12MK/Hora",
+      "description": "Descubre la forma más sencilla de ganar kamas en Dofus unity. Track: Egzod, Lost Sky, Alaina Cross - Fight In Me Music ...",
+      "channel": "Freezer",
+      "date": "2026-11-28T14:27:40Z",
+      "url": "https://www.youtube.com/watch?v=le46_In6oOw",
+      "views": 27,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "es",
+      "duration_seconds": 718,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Descubre la forma más sencilla de ganar kamas en Dofus unity. Track: Egzod, Lost Sky, Alaina Cross - Fight In Me Music ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "es",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 0,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 74.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -346,7 +393,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 72.9,
+      "score": 72.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -390,7 +437,7 @@
       "channel": "Alexandrecarvm",
       "date": "2026-11-23T15:00:20Z",
       "url": "https://www.youtube.com/watch?v=iHswaIQumSo",
-      "views": 527,
+      "views": 533,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -429,7 +476,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 67.2,
+      "score": 66.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -439,7 +486,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-11-27T17:01:27Z",
       "url": "https://www.youtube.com/watch?v=-QAQe5YQwC8",
-      "views": 7433,
+      "views": 8769,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -469,8 +516,8 @@
           "prix": {
             "count": 4,
             "examples": [
-              "Ahora las ogrinas van a subir de precio gracias a este video jajaja. Estas cosas no son tan fáciles como las pintas bro. Al final la gente va a terminar pagando prácticamente lo mismo que cuesta un emplazamiento a precio normal.",
-              "Segui tu consejo la ultima vez que subiste video de esto y me compre 17 cuentas, esto del almanax se me hace muy tedioso por que primero los recursos suben y bajan bastante de precio, y tienes que comprarlos por adelantado, y no pueds jugar todos los dias a la misma hora habra dias que pierdas esos kamas que compraste en recursos. Pero lo que si me"
+              "Segui tu consejo la ultima vez que subiste video de esto y me compre 17 cuentas, esto del almanax se me hace muy tedioso por que primero los recursos suben y bajan bastante de precio, y tienes que comprarlos por adelantado, y no pueds jugar todos los dias a la misma hora habra dias que pierdas esos kamas que compraste en recursos. Pero lo que si me",
+              "Ahora las ogrinas van a subir de precio gracias a este video jajaja. Estas cosas no son tan fáciles como las pintas bro. Al final la gente va a terminar pagando prácticamente lo mismo que cuesta un emplazamiento a precio normal."
             ]
           },
           "confirmation": {
@@ -483,7 +530,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 66.5,
+      "score": 64.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -534,7 +581,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 65.1,
+      "score": 64.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -544,7 +591,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-11-24T03:01:12Z",
       "url": "https://www.youtube.com/watch?v=afZ6bASDvBs",
-      "views": 3982,
+      "views": 4013,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -588,7 +635,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 64.5,
+      "score": 63.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
