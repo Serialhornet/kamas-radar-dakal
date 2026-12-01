@@ -1,6 +1,6 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-11-30T11:47:54.199993+00:00",
+  "updated_at": "2026-12-01T04:45:55.544597+00:00",
   "items": [
     {
       "id": "iCac7MB9nrc",
@@ -9,7 +9,7 @@
       "channel": "Pilougah",
       "date": "2026-11-22T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=iCac7MB9nrc",
-      "views": 1009,
+      "views": 1021,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -48,7 +48,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 109.2,
+      "score": 108.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -58,7 +58,7 @@
       "channel": "Pilougah",
       "date": "2026-11-29T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=-kXfGPdX9e8",
-      "views": 732,
+      "views": 2319,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -97,7 +97,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 87.0,
+      "score": 84.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -107,7 +107,7 @@
       "channel": "Rocherena",
       "date": "2026-11-28T15:44:44Z",
       "url": "https://www.youtube.com/watch?v=qacb1qwTeMU",
-      "views": 232,
+      "views": 260,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -146,7 +146,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 81.0,
+      "score": 79.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -195,7 +195,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 76.9,
+      "score": 75.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -205,7 +205,7 @@
       "channel": "Layy",
       "date": "2026-11-27T16:35:48Z",
       "url": "https://www.youtube.com/watch?v=k06RH-3Gfv0",
-      "views": 4233,
+      "views": 4658,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -244,7 +244,60 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 75.6,
+      "score": 74.1,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "RUksmzTswxo",
+      "title": "Guía BÁSICA de SASTRE || Aprende a subirlo de nivel y ganar kamas con él en DOFUS 3",
+      "description": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
+      "channel": "Torrente Arcano",
+      "date": "2026-11-30T17:01:07Z",
+      "url": "https://www.youtube.com/watch?v=RUksmzTswxo",
+      "views": 2734,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "es-ES",
+      "duration_seconds": 1431,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "es-ES",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 9,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 1,
+            "examples": [
+              "Si bien gasta más kamas, a mi me funcionó mucho subir siempre crafteando items de distinto nivel (al ir subiendo) y luego usar esos mismos items para subir sastremago, lo cual además ayuda a vender los items. Demora más y la lista de compras es una locura, pero en general se recuperan las kamas invertidas. Eso y aprovechar a que haya bono de oficio"
+            ]
+          },
+          "confirmation": {
+            "count": 1,
+            "examples": [
+              "Hubiera sido genial que comentaras más de las recetas de lvl más altos ( que son por lo general más caras) tipo 150- 190 ya que me suelo estancar más en esos niveles, esperaba algún consejo en específico sobre eso pero no pasa nada , gracias por el video crack"
+            ]
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 71.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -254,7 +307,7 @@
       "channel": "Tenmalexis",
       "date": "2026-11-27T17:00:16Z",
       "url": "https://www.youtube.com/watch?v=7IDWyARMV18",
-      "views": 3458,
+      "views": 3610,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -295,7 +348,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 72.4,
+      "score": 71.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -305,7 +358,7 @@
       "channel": "Radgeur",
       "date": "2026-11-23T16:00:21Z",
       "url": "https://www.youtube.com/watch?v=Y-iu78tP0jQ",
-      "views": 1568,
+      "views": 1574,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -344,59 +397,42 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 72.2,
+      "score": 71.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
-      "id": "le46_In6oOw",
-      "title": "Dofus la mejor guía de Kamas 12MK/Hora",
-      "description": "Descubre la forma más sencilla de ganar kamas en Dofus unity. Track: Egzod, Lost Sky, Alaina Cross - Fight In Me Music ...",
-      "channel": "Freezer",
-      "date": "2026-11-28T14:27:40Z",
-      "url": "https://www.youtube.com/watch?v=le46_In6oOw",
-      "views": 1948,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "es",
-      "duration_seconds": 718,
+      "id": "link:https://www.reddit.com/r/DOFUS_FRANCE/comments/1w139ph/je_viens_de_me_faire_de_11_millions_de_k_en/",
+      "title": "Je viens de me faire + de 11 millions de k en brisage",
+      "description": "Témoignage DOFUS Unity sur du brisage d'équipement avec gros coefficient. Les prix et coefficients montrés ne garantissent aucune rentabilité sur Dakal.",
+      "channel": "Reddit · r/DOFUS_FRANCE",
+      "date": "2026-08-28T00:00:00Z",
+      "url": "https://www.reddit.com/r/DOFUS_FRANCE/comments/1w139ph/je_viens_de_me_faire_de_11_millions_de_k_en/",
+      "views": null,
+      "source": "Lien sélectionné",
+      "source_platform": "site",
+      "source_format": "article",
+      "source_type": "article",
+      "langue": "Non vérifiée",
       "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Descubre la forma más sencilla de ganar kamas en Dofus unity. Track: Egzod, Lost Sky, Alaina Cross - Fight In Me Music ...",
+        "categorie": "Brisage / runes",
+        "resume_source": "Témoignage DOFUS Unity sur du brisage d'équipement avec gros coefficient. Les prix et coefficients montrés ne garantissent aucune rentabilité sur Dakal.",
         "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
         "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
         "budget": "Inconnu; verifier les prix sur Dakal.",
         "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
         "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "es",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+        "langue": "Non verifiee",
+        "compatibilite_mono": "À vérifier dans la source"
       },
-      "monocompte": false,
+      "fiche_fr": "Lien sélectionné : contenu non transcrit.",
+      "monocompte": true,
       "commentaires": {
-        "status": "echantillon",
-        "analysed": 2,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 1,
-            "examples": [
-              "Saludos! confirmo, esta guía funciona. y es aplicable a muchas zonas. entonces da igual que muchos hagan lo mismo porque siempre existe una zona buena para repetir el proceso."
-            ]
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
       },
-      "score": 70.2,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+      "score": 69
     },
     {
       "id": "lh-XNOwZdOM",
@@ -444,42 +480,59 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 69.9,
+      "score": 68.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
-      "id": "link:https://www.reddit.com/r/DOFUS_FRANCE/comments/1w139ph/je_viens_de_me_faire_de_11_millions_de_k_en/",
-      "title": "Je viens de me faire + de 11 millions de k en brisage",
-      "description": "Témoignage DOFUS Unity sur du brisage d'équipement avec gros coefficient. Les prix et coefficients montrés ne garantissent aucune rentabilité sur Dakal.",
-      "channel": "Reddit · r/DOFUS_FRANCE",
-      "date": "2026-08-28T00:00:00Z",
-      "url": "https://www.reddit.com/r/DOFUS_FRANCE/comments/1w139ph/je_viens_de_me_faire_de_11_millions_de_k_en/",
-      "views": null,
-      "source": "Lien sélectionné",
-      "source_platform": "site",
-      "source_format": "article",
-      "source_type": "article",
-      "langue": "Non vérifiée",
+      "id": "le46_In6oOw",
+      "title": "Dofus la mejor guía de Kamas 12MK/Hora",
+      "description": "Descubre la forma más sencilla de ganar kamas en Dofus unity. Track: Egzod, Lost Sky, Alaina Cross - Fight In Me Music ...",
+      "channel": "Freezer",
+      "date": "2026-11-28T14:27:40Z",
+      "url": "https://www.youtube.com/watch?v=le46_In6oOw",
+      "views": 2530,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "es",
+      "duration_seconds": 718,
       "detail": {
-        "categorie": "Brisage / runes",
-        "resume_source": "Témoignage DOFUS Unity sur du brisage d'équipement avec gros coefficient. Les prix et coefficients montrés ne garantissent aucune rentabilité sur Dakal.",
+        "categorie": "Astuces kamas",
+        "resume_source": "Descubre la forma más sencilla de ganar kamas en Dofus unity. Track: Egzod, Lost Sky, Alaina Cross - Fight In Me Music ...",
         "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
         "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
         "budget": "Inconnu; verifier les prix sur Dakal.",
         "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
         "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "Non verifiee",
-        "compatibilite_mono": "À vérifier dans la source"
+        "langue": "es",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
       },
-      "fiche_fr": "Lien sélectionné : contenu non transcrit.",
-      "monocompte": true,
+      "monocompte": false,
       "commentaires": {
-        "status": "non_analyses",
-        "analysed": 0,
-        "signals": {},
-        "examples": []
+        "status": "echantillon",
+        "analysed": 3,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 1,
+            "examples": [
+              "Saludos! confirmo, esta guía funciona. y es aplicable a muchas zonas. entonces da igual que muchos hagan lo mismo porque siempre existe una zona buena para repetir el proceso."
+            ]
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 69
+      "score": 68.6,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
       "id": "iHswaIQumSo",
@@ -488,7 +541,7 @@
       "channel": "Alexandrecarvm",
       "date": "2026-11-23T15:00:20Z",
       "url": "https://www.youtube.com/watch?v=iHswaIQumSo",
-      "views": 576,
+      "views": 593,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -527,7 +580,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 64.1,
+      "score": 63.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -557,28 +610,12 @@
       },
       "monocompte": false,
       "commentaires": {
-        "status": "echantillon",
-        "analysed": 1,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 1,
-            "examples": [
-              "Faut arrêter les astuces kamas stp. Js sa par d'un bon sentiment mais tu tue l'économie du jeux en fesant des vidéos astuces kamas."
-            ]
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
       },
-      "score": 62.0,
+      "score": 61.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -588,7 +625,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-11-27T17:01:27Z",
       "url": "https://www.youtube.com/watch?v=-QAQe5YQwC8",
-      "views": 10584,
+      "views": 11004,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -632,7 +669,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 60.2,
+      "score": 58.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
