@@ -1,7 +1,56 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-12-01T04:45:55.544597+00:00",
+  "updated_at": "2026-12-02T05:52:49.567835+00:00",
   "items": [
+    {
+      "id": "ImO7v72hL2k",
+      "title": "Gagne des kamas et xp ton métier éleveur en même temps - Jour 18 élevage #dofus #dofusunity",
+      "description": "Bien vérifier le volume de vente journalier, sur ce booster c'est 1600 par jour! #dofusguide #kamastips #kamas.",
+      "channel": "Rocherena",
+      "date": "2026-12-01T17:56:45Z",
+      "url": "https://www.youtube.com/watch?v=ImO7v72hL2k",
+      "views": 173,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 43,
+      "detail": {
+        "categorie": "Craft / métiers",
+        "resume_source": "Bien vérifier le volume de vente journalier, sur ce booster c'est 1600 par jour! #dofusguide #kamastips #kamas.",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 0,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 112.1,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
     {
       "id": "iCac7MB9nrc",
       "title": "J’ai fait 1350 crafts grâce à l’Almanax ! (Astuce Kamas Monocompte)",
@@ -9,7 +58,7 @@
       "channel": "Pilougah",
       "date": "2026-11-22T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=iCac7MB9nrc",
-      "views": 1021,
+      "views": 1040,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -48,7 +97,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 108.1,
+      "score": 106.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -58,7 +107,7 @@
       "channel": "Pilougah",
       "date": "2026-11-29T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=-kXfGPdX9e8",
-      "views": 2319,
+      "views": 3860,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -79,7 +128,7 @@
       "monocompte": false,
       "commentaires": {
         "status": "echantillon",
-        "analysed": 1,
+        "analysed": 2,
         "signals": {
           "attention": {
             "count": 0,
@@ -97,7 +146,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 84.3,
+      "score": 81.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -107,7 +156,7 @@
       "channel": "Rocherena",
       "date": "2026-11-28T15:44:44Z",
       "url": "https://www.youtube.com/watch?v=qacb1qwTeMU",
-      "views": 260,
+      "views": 271,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -146,32 +195,32 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 79.9,
+      "score": 78.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
-      "id": "XgZkybbkxB0",
-      "title": "Kamas ET archimonstres sur Dofus 3 ? Les deux, en même temps",
-      "description": "L'HDV et les archimonstres suivis depuis le panel NEXORA, 24h/24 dans le cloud. Une semaine avec NEXORA… et toi, ...",
-      "channel": "NEXORA Officiel",
-      "date": "2026-11-25T17:30:18Z",
-      "url": "https://www.youtube.com/watch?v=XgZkybbkxB0",
-      "views": 4,
+      "id": "YKPvWoTw_rE",
+      "title": "tip_de_kamas_con_tem pe",
+      "description": "Bienvenidos a mi canal de DOFUS UNITY! Aquí encontrarás aventuras, combates, estrategias, logros, momentos épicos y ...",
+      "channel": "tem-pe",
+      "date": "2026-12-02T04:30:31Z",
+      "url": "https://www.youtube.com/watch?v=YKPvWoTw_rE",
+      "views": 0,
       "source": "YouTube",
       "source_platform": "youtube",
-      "source_format": "court",
+      "source_format": "video",
       "source_type": "video",
-      "langue": "fr",
-      "duration_seconds": 23,
+      "langue": "es",
+      "duration_seconds": 251,
       "detail": {
         "categorie": "Astuces kamas",
-        "resume_source": "L'HDV et les archimonstres suivis depuis le panel NEXORA, 24h/24 dans le cloud. Une semaine avec NEXORA… et toi, ...",
+        "resume_source": "Bienvenidos a mi canal de DOFUS UNITY! Aquí encontrarás aventuras, combates, estrategias, logros, momentos épicos y ...",
         "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
         "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
         "budget": "Inconnu; verifier les prix sur Dakal.",
         "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
         "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr",
+        "langue": "es",
         "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
       },
       "monocompte": false,
@@ -195,7 +244,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 75.8,
+      "score": 74.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -205,7 +254,7 @@
       "channel": "Layy",
       "date": "2026-11-27T16:35:48Z",
       "url": "https://www.youtube.com/watch?v=k06RH-3Gfv0",
-      "views": 4658,
+      "views": 4951,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -244,60 +293,56 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 74.1,
+      "score": 72.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
-      "id": "RUksmzTswxo",
-      "title": "Guía BÁSICA de SASTRE || Aprende a subirlo de nivel y ganar kamas con él en DOFUS 3",
-      "description": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
-      "channel": "Torrente Arcano",
-      "date": "2026-11-30T17:01:07Z",
-      "url": "https://www.youtube.com/watch?v=RUksmzTswxo",
-      "views": 2734,
+      "id": "Y-iu78tP0jQ",
+      "title": "Technique pour gagner100M de kamas rapidement (Il faut un peu de chance :D ) #dofus #dofusunity",
+      "description": "En live tous les matins à partir de 10h sauf dimanche Réseaux sociaux : - Twitch : https://www.twitch.tv/radgeur - Twitter ...",
+      "channel": "Radgeur",
+      "date": "2026-11-23T16:00:21Z",
+      "url": "https://www.youtube.com/watch?v=Y-iu78tP0jQ",
+      "views": 1577,
       "source": "YouTube",
       "source_platform": "youtube",
-      "source_format": "video",
+      "source_format": "court",
       "source_type": "video",
-      "langue": "es-ES",
-      "duration_seconds": 1431,
+      "langue": "fr-FR",
+      "duration_seconds": 67,
       "detail": {
         "categorie": "Astuces kamas",
-        "resume_source": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
+        "resume_source": "En live tous les matins à partir de 10h sauf dimanche Réseaux sociaux : - Twitch : https://www.twitch.tv/radgeur - Twitter ...",
         "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
         "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
         "budget": "Inconnu; verifier les prix sur Dakal.",
         "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
         "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "es-ES",
+        "langue": "fr-FR",
         "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
       },
       "monocompte": false,
       "commentaires": {
         "status": "echantillon",
-        "analysed": 9,
+        "analysed": 0,
         "signals": {
           "attention": {
             "count": 0,
             "examples": []
           },
           "prix": {
-            "count": 1,
-            "examples": [
-              "Si bien gasta más kamas, a mi me funcionó mucho subir siempre crafteando items de distinto nivel (al ir subiendo) y luego usar esos mismos items para subir sastremago, lo cual además ayuda a vender los items. Demora más y la lista de compras es una locura, pero en general se recuperan las kamas invertidas. Eso y aprovechar a que haya bono de oficio"
-            ]
+            "count": 0,
+            "examples": []
           },
           "confirmation": {
-            "count": 1,
-            "examples": [
-              "Hubiera sido genial que comentaras más de las recetas de lvl más altos ( que son por lo general más caras) tipo 150- 190 ya que me suelo estancar más en esos niveles, esperaba algún consejo en específico sobre eso pero no pasa nada , gracias por el video crack"
-            ]
+            "count": 0,
+            "examples": []
           }
         },
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 71.5,
+      "score": 69.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -307,7 +352,7 @@
       "channel": "Tenmalexis",
       "date": "2026-11-27T17:00:16Z",
       "url": "https://www.youtube.com/watch?v=7IDWyARMV18",
-      "views": 3610,
+      "views": 3698,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -348,56 +393,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 71.2,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "Y-iu78tP0jQ",
-      "title": "Technique pour gagner100M de kamas rapidement (Il faut un peu de chance :D ) #dofus #dofusunity",
-      "description": "En live tous les matins à partir de 10h sauf dimanche Réseaux sociaux : - Twitch : https://www.twitch.tv/radgeur - Twitter ...",
-      "channel": "Radgeur",
-      "date": "2026-11-23T16:00:21Z",
-      "url": "https://www.youtube.com/watch?v=Y-iu78tP0jQ",
-      "views": 1574,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "court",
-      "source_type": "video",
-      "langue": "fr-FR",
-      "duration_seconds": 67,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "En live tous les matins à partir de 10h sauf dimanche Réseaux sociaux : - Twitch : https://www.twitch.tv/radgeur - Twitter ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr-FR",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 0,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 71.1,
+      "score": 69.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -435,52 +431,56 @@
       "score": 69
     },
     {
-      "id": "lh-XNOwZdOM",
-      "title": "dofus_tip_de_kamas",
-      "description": "si quieres hacer mazmorras y cositas en el juego envia mp a mi pj tem-pe ¡Vamos con un cosejito para kamas en DOFUS Unity ...",
-      "channel": "tem-pe",
-      "date": "2026-11-27T01:30:39Z",
-      "url": "https://www.youtube.com/watch?v=lh-XNOwZdOM",
-      "views": 7,
+      "id": "RUksmzTswxo",
+      "title": "Guía BÁSICA de SASTRE || Aprende a subirlo de nivel y ganar kamas con él en DOFUS 3",
+      "description": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
+      "channel": "Torrente Arcano",
+      "date": "2026-11-30T17:01:07Z",
+      "url": "https://www.youtube.com/watch?v=RUksmzTswxo",
+      "views": 4024,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
       "source_type": "video",
-      "langue": "es",
-      "duration_seconds": 271,
+      "langue": "es-ES",
+      "duration_seconds": 1431,
       "detail": {
         "categorie": "Astuces kamas",
-        "resume_source": "si quieres hacer mazmorras y cositas en el juego envia mp a mi pj tem-pe ¡Vamos con un cosejito para kamas en DOFUS Unity ...",
+        "resume_source": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
         "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
         "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
         "budget": "Inconnu; verifier les prix sur Dakal.",
         "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
         "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "es",
+        "langue": "es-ES",
         "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
       },
       "monocompte": false,
       "commentaires": {
         "status": "echantillon",
-        "analysed": 0,
+        "analysed": 10,
         "signals": {
           "attention": {
             "count": 0,
             "examples": []
           },
           "prix": {
-            "count": 0,
-            "examples": []
+            "count": 1,
+            "examples": [
+              "Si bien gasta más kamas, a mi me funcionó mucho subir siempre crafteando items de distinto nivel (al ir subiendo) y luego usar esos mismos items para subir sastremago, lo cual además ayuda a vender los items. Demora más y la lista de compras es una locura, pero en general se recuperan las kamas invertidas. Eso y aprovechar a que haya bono de oficio"
+            ]
           },
           "confirmation": {
-            "count": 0,
-            "examples": []
+            "count": 1,
+            "examples": [
+              "Hubiera sido genial que comentaras más de las recetas de lvl más altos ( que son por lo general más caras) tipo 150- 190 ya que me suelo estancar más en esos niveles, esperaba algún consejo en específico sobre eso pero no pasa nada , gracias por el video crack"
+            ]
           }
         },
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 68.8,
+      "score": 68.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -490,7 +490,7 @@
       "channel": "Freezer",
       "date": "2026-11-28T14:27:40Z",
       "url": "https://www.youtube.com/watch?v=le46_In6oOw",
-      "views": 2530,
+      "views": 2878,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -531,7 +531,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 68.6,
+      "score": 66.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -541,7 +541,7 @@
       "channel": "Alexandrecarvm",
       "date": "2026-11-23T15:00:20Z",
       "url": "https://www.youtube.com/watch?v=iHswaIQumSo",
-      "views": 593,
+      "views": 599,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -580,7 +580,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 63.0,
+      "score": 61.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -615,61 +615,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 61.0,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "-QAQe5YQwC8",
-      "title": "Aprovecha ESTA OFERTA para ganar KAMAS durante TODO EL AÑO en DOFUS 3",
-      "description": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
-      "channel": "Torrente Arcano",
-      "date": "2026-11-27T17:01:27Z",
-      "url": "https://www.youtube.com/watch?v=-QAQe5YQwC8",
-      "views": 11004,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "es-ES",
-      "duration_seconds": 963,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "es-ES",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 20,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 3,
-            "examples": [
-              "Segui tu consejo la ultima vez que subiste video de esto y me compre 17 cuentas, esto del almanax se me hace muy tedioso por que primero los recursos suben y bajan bastante de precio, y tienes que comprarlos por adelantado, y no pueds jugar todos los dias a la misma hora habra dias que pierdas esos kamas que compraste en recursos. Pero lo que si me",
-              "Ahora las ogrinas van a subir de precio gracias a este video jajaja. Estas cosas no son tan fáciles como las pintas bro. Al final la gente va a terminar pagando prácticamente lo mismo que cuesta un emplazamiento a precio normal."
-            ]
-          },
-          "confirmation": {
-            "count": 1,
-            "examples": [
-              "Ahora las ogrinas van a subir de precio gracias a este video jajaja. Estas cosas no son tan fáciles como las pintas bro. Al final la gente va a terminar pagando prácticamente lo mismo que cuesta un emplazamiento a precio normal."
-            ]
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 58.8,
+      "score": 59.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -739,6 +685,60 @@
         "examples": []
       },
       "score": 57
+    },
+    {
+      "id": "-QAQe5YQwC8",
+      "title": "Aprovecha ESTA OFERTA para ganar KAMAS durante TODO EL AÑO en DOFUS 3",
+      "description": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
+      "channel": "Torrente Arcano",
+      "date": "2026-11-27T17:01:27Z",
+      "url": "https://www.youtube.com/watch?v=-QAQe5YQwC8",
+      "views": 11326,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "es-ES",
+      "duration_seconds": 963,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "es-ES",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 20,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 3,
+            "examples": [
+              "Segui tu consejo la ultima vez que subiste video de esto y me compre 17 cuentas, esto del almanax se me hace muy tedioso por que primero los recursos suben y bajan bastante de precio, y tienes que comprarlos por adelantado, y no pueds jugar todos los dias a la misma hora habra dias que pierdas esos kamas que compraste en recursos. Pero lo que si me",
+              "Ahora las ogrinas van a subir de precio gracias a este video jajaja. Estas cosas no son tan fáciles como las pintas bro. Al final la gente va a terminar pagando prácticamente lo mismo que cuesta un emplazamiento a precio normal."
+            ]
+          },
+          "confirmation": {
+            "count": 1,
+            "examples": [
+              "Ahora las ogrinas van a subir de precio gracias a este video jajaja. Estas cosas no son tan fáciles como las pintas bro. Al final la gente va a terminar pagando prácticamente lo mismo que cuesta un emplazamiento a precio normal."
+            ]
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 56.9,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     }
   ],
   "notice": "DOFUS Unity/Dakal; commentaires publics indicatifs; aucune transcription ni verification de prix."
