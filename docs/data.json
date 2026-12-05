@@ -1,7 +1,56 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-12-04T22:01:59.560828+00:00",
+  "updated_at": "2026-12-05T10:51:46.454497+00:00",
   "items": [
+    {
+      "id": "b6dG5p5kB-Q",
+      "title": "Speed Farm cadeaux de Noel | Butin 8 | DOFUS UNITY | 24m Kamas en 1h30",
+      "description": "",
+      "channel": "Bigott",
+      "date": "2026-12-05T02:16:41Z",
+      "url": "https://www.youtube.com/watch?v=b6dG5p5kB-Q",
+      "views": 26,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "en",
+      "duration_seconds": 103,
+      "detail": {
+        "categorie": "Farm / drop",
+        "resume_source": "Description absente.",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "en",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 0,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 112.4,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
     {
       "id": "ImO7v72hL2k",
       "title": "Gagne des kamas et xp ton métier éleveur en même temps - Jour 18 élevage #dofus #dofusunity",
@@ -9,7 +58,7 @@
       "channel": "Rocherena",
       "date": "2026-12-01T17:56:45Z",
       "url": "https://www.youtube.com/watch?v=ImO7v72hL2k",
-      "views": 568,
+      "views": 582,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -50,7 +99,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 107.7,
+      "score": 106.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -60,7 +109,7 @@
       "channel": "Pilougah",
       "date": "2026-11-22T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=iCac7MB9nrc",
-      "views": 1053,
+      "views": 1057,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -99,7 +148,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 102.5,
+      "score": 101.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -109,7 +158,7 @@
       "channel": "Pilougah",
       "date": "2026-12-03T16:00:16Z",
       "url": "https://www.youtube.com/watch?v=f7mHTWqASzM",
-      "views": 528,
+      "views": 689,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -148,7 +197,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 86.6,
+      "score": 85.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -158,7 +207,7 @@
       "channel": "Rocherena",
       "date": "2026-11-28T15:44:44Z",
       "url": "https://www.youtube.com/watch?v=qacb1qwTeMU",
-      "views": 293,
+      "views": 296,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -197,7 +246,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 74.3,
+      "score": 73.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -207,7 +256,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-04T17:01:33Z",
       "url": "https://www.youtube.com/watch?v=qGY6tlIg4HQ",
-      "views": 975,
+      "views": 2172,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -228,19 +277,22 @@
       "monocompte": false,
       "commentaires": {
         "status": "echantillon",
-        "analysed": 3,
+        "analysed": 4,
         "signals": {
           "attention": {
             "count": 0,
             "examples": []
           },
           "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
             "count": 1,
             "examples": [
+              "Muchas gracias TorrenTherian arcano, gracias a ti y tus guias ahora tengo todos los oficios al nivel 200, los cuales subi utilizando las mejores y mas eficientes recetas, gane kamas, mi personaje es nivel mega 156769, tengo un magister en prevencion de riesgos, vivo en francia, trabajo para ankama games, tengo codigo de creador, trabajo para riot g"
+            ]
+          },
+          "confirmation": {
+            "count": 2,
+            "examples": [
+              "Muchas gracias TorrenTherian arcano, gracias a ti y tus guias ahora tengo todos los oficios al nivel 200, los cuales subi utilizando las mejores y mas eficientes recetas, gane kamas, mi personaje es nivel mega 156769, tengo un magister en prevencion de riesgos, vivo en francia, trabajo para ankama games, tengo codigo de creador, trabajo para riot g",
               "hola BOSS tambien puedes enseñarnos como configurar correctamente la xp de 100% o 150 % o 200% de bonus en xp de oficios para que todos sepamos gracias cultura dofusioana"
             ]
           }
@@ -248,7 +300,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 73.7,
+      "score": 71.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -258,7 +310,7 @@
       "channel": "Pilougah",
       "date": "2026-11-29T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=-kXfGPdX9e8",
-      "views": 7872,
+      "views": 9628,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -297,7 +349,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 73.2,
+      "score": 70.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -346,7 +398,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 70.9,
+      "score": 70.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -384,62 +436,13 @@
       "score": 69
     },
     {
-      "id": "Y-iu78tP0jQ",
-      "title": "Technique pour gagner100M de kamas rapidement (Il faut un peu de chance :D ) #dofus #dofusunity",
-      "description": "En live tous les matins à partir de 10h sauf dimanche Réseaux sociaux : - Twitch : https://www.twitch.tv/radgeur - Twitter ...",
-      "channel": "Radgeur",
-      "date": "2026-11-23T16:00:21Z",
-      "url": "https://www.youtube.com/watch?v=Y-iu78tP0jQ",
-      "views": 1623,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "court",
-      "source_type": "video",
-      "langue": "fr-FR",
-      "duration_seconds": 67,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "En live tous les matins à partir de 10h sauf dimanche Réseaux sociaux : - Twitch : https://www.twitch.tv/radgeur - Twitter ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr-FR",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 0,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 65.5,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
       "id": "RUksmzTswxo",
       "title": "Guía BÁSICA de SASTRE || Aprende a subirlo de nivel y ganar kamas con él en DOFUS 3",
       "description": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
       "channel": "Torrente Arcano",
       "date": "2026-11-30T17:01:07Z",
       "url": "https://www.youtube.com/watch?v=RUksmzTswxo",
-      "views": 4513,
+      "views": 4583,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -482,7 +485,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 64.2,
+      "score": 63.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -492,7 +495,7 @@
       "channel": "tem-pe",
       "date": "2026-11-27T01:30:39Z",
       "url": "https://www.youtube.com/watch?v=lh-XNOwZdOM",
-      "views": 14,
+      "views": 15,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -531,7 +534,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 63.2,
+      "score": 62.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -541,7 +544,7 @@
       "channel": "Freezer",
       "date": "2026-11-28T14:27:40Z",
       "url": "https://www.youtube.com/watch?v=le46_In6oOw",
-      "views": 3051,
+      "views": 3121,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -582,56 +585,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 62.5,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "iHswaIQumSo",
-      "title": "A Jornada do HUPPERMAGO #9 — Gastando Kamas + Novo Dofus | Dofus Unity",
-      "description": "Equipamentos novos e o começo do Dofus Vigilantes! No episódio 9 da Jornada do Huppermago eu mostro o set novo que ...",
-      "channel": "Alexandrecarvm",
-      "date": "2026-11-23T15:00:20Z",
-      "url": "https://www.youtube.com/watch?v=iHswaIQumSo",
-      "views": 616,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "pt-PT",
-      "duration_seconds": 1755,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Equipamentos novos e o começo do Dofus Vigilantes! No episódio 9 da Jornada do Huppermago eu mostro o set novo que ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "pt-PT",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 4,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 57.4,
+      "score": 61.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
