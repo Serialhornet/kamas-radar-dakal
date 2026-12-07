@@ -1,6 +1,6 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-12-06T21:55:36.114549+00:00",
+  "updated_at": "2026-12-07T11:43:15.013441+00:00",
   "items": [
     {
       "id": "9lbFqGQAjwU",
@@ -9,62 +9,13 @@
       "channel": "Bigott",
       "date": "2026-12-06T13:10:49Z",
       "url": "https://www.youtube.com/watch?v=9lbFqGQAjwU",
-      "views": 34,
+      "views": 473,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
       "source_type": "video",
       "langue": "en",
       "duration_seconds": 159,
-      "detail": {
-        "categorie": "Farm / drop",
-        "resume_source": "Description absente.",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "en",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 0,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 112.4,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "b6dG5p5kB-Q",
-      "title": "Speed Farm cadeaux de Noel | Butin 8 | DOFUS UNITY | 24m Kamas en 1h30",
-      "description": "",
-      "channel": "Bigott",
-      "date": "2026-12-05T02:16:41Z",
-      "url": "https://www.youtube.com/watch?v=b6dG5p5kB-Q",
-      "views": 336,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "court",
-      "source_type": "video",
-      "langue": "en",
-      "duration_seconds": 103,
       "detail": {
         "categorie": "Farm / drop",
         "resume_source": "Description absente.",
@@ -97,7 +48,56 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 109.9,
+      "score": 111.1,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "b6dG5p5kB-Q",
+      "title": "Speed Farm cadeaux de Noel | Butin 8 | DOFUS UNITY | 24m Kamas en 1h30",
+      "description": "",
+      "channel": "Bigott",
+      "date": "2026-12-05T02:16:41Z",
+      "url": "https://www.youtube.com/watch?v=b6dG5p5kB-Q",
+      "views": 390,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 103,
+      "detail": {
+        "categorie": "Farm / drop",
+        "resume_source": "Description absente.",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 1,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 109.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -107,7 +107,7 @@
       "channel": "Rocherena",
       "date": "2026-12-01T17:56:45Z",
       "url": "https://www.youtube.com/watch?v=ImO7v72hL2k",
-      "views": 597,
+      "views": 604,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -148,7 +148,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 104.7,
+      "score": 103.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -158,7 +158,7 @@
       "channel": "Pilougah",
       "date": "2026-11-22T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=iCac7MB9nrc",
-      "views": 1075,
+      "views": 1074,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -183,7 +183,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 99.5,
+      "score": 98.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -193,7 +193,7 @@
       "channel": "Pilougah",
       "date": "2026-12-06T15:00:06Z",
       "url": "https://www.youtube.com/watch?v=uT4F4MuelkQ",
-      "views": 380,
+      "views": 1007,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -214,15 +214,17 @@
       "monocompte": true,
       "commentaires": {
         "status": "echantillon",
-        "analysed": 0,
+        "analysed": 1,
         "signals": {
           "attention": {
             "count": 0,
             "examples": []
           },
           "prix": {
-            "count": 0,
-            "examples": []
+            "count": 1,
+            "examples": [
+              "tu est au courant que c'est le style d'astuce kama qui ne marche plus si trop de monde la fait ><"
+            ]
           },
           "confirmation": {
             "count": 0,
@@ -232,7 +234,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 92.2,
+      "score": 90.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -242,7 +244,7 @@
       "channel": "DamsShiro",
       "date": "2026-12-02T15:30:24Z",
       "url": "https://www.youtube.com/watch?v=aFITE-d5WEo",
-      "views": 5464,
+      "views": 5652,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -283,7 +285,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 84.1,
+      "score": 83.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -293,7 +295,7 @@
       "channel": "Pilougah",
       "date": "2026-12-03T16:00:16Z",
       "url": "https://www.youtube.com/watch?v=f7mHTWqASzM",
-      "views": 944,
+      "views": 981,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -332,7 +334,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 83.2,
+      "score": 82.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -342,7 +344,7 @@
       "channel": "Flynn Dofus",
       "date": "2026-12-06T00:23:36Z",
       "url": "https://www.youtube.com/watch?v=X7qGp7tIwXY",
-      "views": 502,
+      "views": 663,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -383,7 +385,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 73.2,
+      "score": 72.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -393,7 +395,7 @@
       "channel": "Rocherena",
       "date": "2026-11-28T15:44:44Z",
       "url": "https://www.youtube.com/watch?v=qacb1qwTeMU",
-      "views": 298,
+      "views": 299,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -418,7 +420,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 71.3,
+      "score": 70.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -428,7 +430,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-06T03:01:07Z",
       "url": "https://www.youtube.com/watch?v=tQ2TGFVR3uQ",
-      "views": 3386,
+      "views": 3914,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -471,7 +473,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 70.4,
+      "score": 69.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -515,7 +517,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-04T17:01:33Z",
       "url": "https://www.youtube.com/watch?v=qGY6tlIg4HQ",
-      "views": 2803,
+      "views": 2889,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -559,7 +561,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 68.9,
+      "score": 67.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -608,7 +610,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 67.9,
+      "score": 67.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -618,7 +620,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-05T17:01:38Z",
       "url": "https://www.youtube.com/watch?v=1TPcNEqMQIE",
-      "views": 7324,
+      "views": 7823,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -659,7 +661,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 65.9,
+      "score": 64.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -669,7 +671,7 @@
       "channel": "Pilougah",
       "date": "2026-11-29T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=-kXfGPdX9e8",
-      "views": 12737,
+      "views": 13494,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -708,7 +710,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 65.3,
+      "score": 63.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -718,7 +720,7 @@
       "channel": "tem-pe",
       "date": "2026-11-27T01:30:39Z",
       "url": "https://www.youtube.com/watch?v=lh-XNOwZdOM",
-      "views": 15,
+      "views": 16,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -743,7 +745,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 60.2,
+      "score": 59.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -753,7 +755,7 @@
       "channel": "Freezer",
       "date": "2026-11-28T14:27:40Z",
       "url": "https://www.youtube.com/watch?v=le46_In6oOw",
-      "views": 3214,
+      "views": 3256,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -778,7 +780,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 59.3,
+      "score": 58.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
