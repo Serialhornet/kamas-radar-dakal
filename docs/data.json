@@ -1,6 +1,6 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-12-08T20:32:53.504215+00:00",
+  "updated_at": "2026-12-09T15:00:25.663991+00:00",
   "items": [
     {
       "id": "9lbFqGQAjwU",
@@ -9,7 +9,7 @@
       "channel": "Bigott",
       "date": "2026-12-06T13:10:49Z",
       "url": "https://www.youtube.com/watch?v=9lbFqGQAjwU",
-      "views": 1182,
+      "views": 1358,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -48,7 +48,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 108.4,
+      "score": 107.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -58,7 +58,7 @@
       "channel": "Bigott",
       "date": "2026-12-05T02:16:41Z",
       "url": "https://www.youtube.com/watch?v=b6dG5p5kB-Q",
-      "views": 476,
+      "views": 578,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -97,7 +97,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 106.9,
+      "score": 105.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -107,7 +107,7 @@
       "channel": "Rocherena",
       "date": "2026-12-01T17:56:45Z",
       "url": "https://www.youtube.com/watch?v=ImO7v72hL2k",
-      "views": 606,
+      "views": 615,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -148,7 +148,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 101.7,
+      "score": 100.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -158,7 +158,7 @@
       "channel": "Pilougah",
       "date": "2026-11-22T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=iCac7MB9nrc",
-      "views": 1082,
+      "views": 1083,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -183,7 +183,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 96.6,
+      "score": 95.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -193,7 +193,7 @@
       "channel": "Pilougah",
       "date": "2026-12-06T15:00:06Z",
       "url": "https://www.youtube.com/watch?v=uT4F4MuelkQ",
-      "views": 2197,
+      "views": 2594,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -234,7 +234,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 87.5,
+      "score": 85.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -244,7 +244,7 @@
       "channel": "Pilougah",
       "date": "2026-12-07T16:00:26Z",
       "url": "https://www.youtube.com/shorts/AKd-7Azgdro",
-      "views": 564,
+      "views": 809,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -283,7 +283,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 81.7,
+      "score": 80.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -293,7 +293,7 @@
       "channel": "DamsShiro",
       "date": "2026-12-02T15:30:24Z",
       "url": "https://www.youtube.com/watch?v=aFITE-d5WEo",
-      "views": 6213,
+      "views": 6407,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -334,7 +334,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 80.5,
+      "score": 79.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -344,7 +344,7 @@
       "channel": "Pilougah",
       "date": "2026-12-03T16:00:16Z",
       "url": "https://www.youtube.com/watch?v=f7mHTWqASzM",
-      "views": 1078,
+      "views": 1125,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -383,8 +383,42 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 80.1,
+      "score": 78.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "link:https://www.reddit.com/r/DOFUS_FRANCE/comments/1w139ph/je_viens_de_me_faire_de_11_millions_de_k_en/",
+      "title": "Je viens de me faire + de 11 millions de k en brisage",
+      "description": "Témoignage DOFUS Unity sur du brisage d'équipement avec gros coefficient. Les prix et coefficients montrés ne garantissent aucune rentabilité sur Dakal.",
+      "channel": "Reddit · r/DOFUS_FRANCE",
+      "date": "2026-08-28T00:00:00Z",
+      "url": "https://www.reddit.com/r/DOFUS_FRANCE/comments/1w139ph/je_viens_de_me_faire_de_11_millions_de_k_en/",
+      "views": null,
+      "source": "Lien sélectionné",
+      "source_platform": "site",
+      "source_format": "article",
+      "source_type": "article",
+      "langue": "Non vérifiée",
+      "detail": {
+        "categorie": "Brisage / runes",
+        "resume_source": "Témoignage DOFUS Unity sur du brisage d'équipement avec gros coefficient. Les prix et coefficients montrés ne garantissent aucune rentabilité sur Dakal.",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "Non verifiee",
+        "compatibilite_mono": "À vérifier dans la source"
+      },
+      "fiche_fr": "Lien sélectionné : contenu non transcrit.",
+      "monocompte": true,
+      "commentaires": {
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
+      },
+      "score": 69
     },
     {
       "id": "X7qGp7tIwXY",
@@ -393,7 +427,7 @@
       "channel": "Flynn Dofus",
       "date": "2026-12-06T00:23:36Z",
       "url": "https://www.youtube.com/watch?v=X7qGp7tIwXY",
-      "views": 716,
+      "views": 742,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -434,42 +468,8 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 70.0,
+      "score": 68.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "link:https://www.reddit.com/r/DOFUS_FRANCE/comments/1w139ph/je_viens_de_me_faire_de_11_millions_de_k_en/",
-      "title": "Je viens de me faire + de 11 millions de k en brisage",
-      "description": "Témoignage DOFUS Unity sur du brisage d'équipement avec gros coefficient. Les prix et coefficients montrés ne garantissent aucune rentabilité sur Dakal.",
-      "channel": "Reddit · r/DOFUS_FRANCE",
-      "date": "2026-08-28T00:00:00Z",
-      "url": "https://www.reddit.com/r/DOFUS_FRANCE/comments/1w139ph/je_viens_de_me_faire_de_11_millions_de_k_en/",
-      "views": null,
-      "source": "Lien sélectionné",
-      "source_platform": "site",
-      "source_format": "article",
-      "source_type": "article",
-      "langue": "Non vérifiée",
-      "detail": {
-        "categorie": "Brisage / runes",
-        "resume_source": "Témoignage DOFUS Unity sur du brisage d'équipement avec gros coefficient. Les prix et coefficients montrés ne garantissent aucune rentabilité sur Dakal.",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "Non verifiee",
-        "compatibilite_mono": "À vérifier dans la source"
-      },
-      "fiche_fr": "Lien sélectionné : contenu non transcrit.",
-      "monocompte": true,
-      "commentaires": {
-        "status": "non_analyses",
-        "analysed": 0,
-        "signals": {},
-        "examples": []
-      },
-      "score": 69
     },
     {
       "id": "qacb1qwTeMU",
@@ -478,7 +478,7 @@
       "channel": "Rocherena",
       "date": "2026-11-28T15:44:44Z",
       "url": "https://www.youtube.com/watch?v=qacb1qwTeMU",
-      "views": 304,
+      "views": 306,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -503,7 +503,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 68.4,
+      "score": 67.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -513,7 +513,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-06T03:01:07Z",
       "url": "https://www.youtube.com/watch?v=tQ2TGFVR3uQ",
-      "views": 4345,
+      "views": 4471,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -556,7 +556,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 66.6,
+      "score": 65.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -566,7 +566,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-04T17:01:33Z",
       "url": "https://www.youtube.com/watch?v=qGY6tlIg4HQ",
-      "views": 3013,
+      "views": 3060,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -610,7 +610,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 65.8,
+      "score": 64.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -659,7 +659,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 65.0,
+      "score": 63.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -669,7 +669,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-05T17:01:38Z",
       "url": "https://www.youtube.com/watch?v=1TPcNEqMQIE",
-      "views": 8656,
+      "views": 8942,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -710,7 +710,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 61.6,
+      "score": 60.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -720,7 +720,7 @@
       "channel": "Pilougah",
       "date": "2026-11-29T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=-kXfGPdX9e8",
-      "views": 14954,
+      "views": 15569,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -745,42 +745,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 60.2,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "lh-XNOwZdOM",
-      "title": "Kamas en dofus para todo tipo de nivel_tip_de_kamas_con_tempe",
-      "description": "si quieres hacer mazmorras y cositas en el juego envia mp a mi pj tem-pe ¡Vamos con un cosejito para kamas en DOFUS Unity ...",
-      "channel": "tem-pe",
-      "date": "2026-11-27T01:30:39Z",
-      "url": "https://www.youtube.com/watch?v=lh-XNOwZdOM",
-      "views": 18,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "es",
-      "duration_seconds": 271,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "si quieres hacer mazmorras y cositas en el juego envia mp a mi pj tem-pe ¡Vamos con un cosejito para kamas en DOFUS Unity ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "es",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "non_analyses",
-        "analysed": 0,
-        "signals": {},
-        "examples": []
-      },
-      "score": 57.3,
+      "score": 58.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -852,13 +817,48 @@
       "score": 57
     },
     {
+      "id": "lh-XNOwZdOM",
+      "title": "Kamas en dofus para todo tipo de nivel_tip_de_kamas_con_tempe",
+      "description": "si quieres hacer mazmorras y cositas en el juego envia mp a mi pj tem-pe ¡Vamos con un cosejito para kamas en DOFUS Unity ...",
+      "channel": "tem-pe",
+      "date": "2026-11-27T01:30:39Z",
+      "url": "https://www.youtube.com/watch?v=lh-XNOwZdOM",
+      "views": 18,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "es",
+      "duration_seconds": 271,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "si quieres hacer mazmorras y cositas en el juego envia mp a mi pj tem-pe ¡Vamos con un cosejito para kamas en DOFUS Unity ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "es",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
+      },
+      "score": 56.1,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
       "id": "le46_In6oOw",
       "title": "Dofus la mejor guía de Kamas 12MK/Hora",
       "description": "Descubre la forma más sencilla de ganar kamas en Dofus unity. Track: Egzod, Lost Sky, Alaina Cross - Fight In Me Music ...",
       "channel": "Freezer",
       "date": "2026-11-28T14:27:40Z",
       "url": "https://www.youtube.com/watch?v=le46_In6oOw",
-      "views": 3337,
+      "views": 3378,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -883,7 +883,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 56.3,
+      "score": 55.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     }
   ],
