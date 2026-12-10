@@ -1,6 +1,6 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-12-09T15:00:25.663991+00:00",
+  "updated_at": "2026-12-10T08:52:54.618620+00:00",
   "items": [
     {
       "id": "9lbFqGQAjwU",
@@ -9,7 +9,7 @@
       "channel": "Bigott",
       "date": "2026-12-06T13:10:49Z",
       "url": "https://www.youtube.com/watch?v=9lbFqGQAjwU",
-      "views": 1358,
+      "views": 1427,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -48,7 +48,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 107.0,
+      "score": 105.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -58,7 +58,7 @@
       "channel": "Bigott",
       "date": "2026-12-05T02:16:41Z",
       "url": "https://www.youtube.com/watch?v=b6dG5p5kB-Q",
-      "views": 578,
+      "views": 660,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -97,7 +97,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 105.6,
+      "score": 104.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -107,7 +107,7 @@
       "channel": "Rocherena",
       "date": "2026-12-01T17:56:45Z",
       "url": "https://www.youtube.com/watch?v=ImO7v72hL2k",
-      "views": 615,
+      "views": 621,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -148,7 +148,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 100.6,
+      "score": 99.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -183,7 +183,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 95.4,
+      "score": 94.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -193,7 +193,7 @@
       "channel": "Pilougah",
       "date": "2026-12-06T15:00:06Z",
       "url": "https://www.youtube.com/watch?v=uT4F4MuelkQ",
-      "views": 2594,
+      "views": 2831,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -234,7 +234,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 85.9,
+      "score": 84.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -244,7 +244,7 @@
       "channel": "Pilougah",
       "date": "2026-12-07T16:00:26Z",
       "url": "https://www.youtube.com/shorts/AKd-7Azgdro",
-      "views": 809,
+      "views": 943,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -283,7 +283,56 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 80.3,
+      "score": 79.0,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "wL-RgH3zsio",
+      "title": "¡2 MILLONES de KAMAS en MINUTOS en la ISLA NAWIDAD! 🎄💰 | Guía de Kamas",
+      "description": "Descubre cómo conseguir millones de kamas aprovechando la Isla Nawidad en DOFUS Unity. ¡Un método de farmeo que ...",
+      "channel": "Shallo ",
+      "date": "2026-12-09T17:00:34Z",
+      "url": "https://www.youtube.com/watch?v=wL-RgH3zsio",
+      "views": 454,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "es",
+      "duration_seconds": 1060,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Descubre cómo conseguir millones de kamas aprovechando la Isla Nawidad en DOFUS Unity. ¡Un método de farmeo que ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "es",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 0,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 78.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -293,7 +342,7 @@
       "channel": "DamsShiro",
       "date": "2026-12-02T15:30:24Z",
       "url": "https://www.youtube.com/watch?v=aFITE-d5WEo",
-      "views": 6407,
+      "views": 6592,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -334,7 +383,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 79.1,
+      "score": 77.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -344,7 +393,7 @@
       "channel": "Pilougah",
       "date": "2026-12-03T16:00:16Z",
       "url": "https://www.youtube.com/watch?v=f7mHTWqASzM",
-      "views": 1125,
+      "views": 1131,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -383,7 +432,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 78.9,
+      "score": 77.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -427,7 +476,7 @@
       "channel": "Flynn Dofus",
       "date": "2026-12-06T00:23:36Z",
       "url": "https://www.youtube.com/watch?v=X7qGp7tIwXY",
-      "views": 742,
+      "views": 751,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -468,7 +517,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 68.8,
+      "score": 67.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -478,7 +527,7 @@
       "channel": "Rocherena",
       "date": "2026-11-28T15:44:44Z",
       "url": "https://www.youtube.com/watch?v=qacb1qwTeMU",
-      "views": 306,
+      "views": 307,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -503,7 +552,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 67.2,
+      "score": 66.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -513,7 +562,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-06T03:01:07Z",
       "url": "https://www.youtube.com/watch?v=tQ2TGFVR3uQ",
-      "views": 4471,
+      "views": 4595,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -556,61 +605,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 65.3,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "qGY6tlIg4HQ",
-      "title": "Guía BÁSICA de Joyero || Cómo subirlo de nivel y hacer kamas en DOFUS 3 (video realista XD)",
-      "description": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
-      "channel": "Torrente Arcano",
-      "date": "2026-12-04T17:01:33Z",
-      "url": "https://www.youtube.com/watch?v=qGY6tlIg4HQ",
-      "views": 3060,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "es-ES",
-      "duration_seconds": 1507,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "es-ES",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 4,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 1,
-            "examples": [
-              "Muchas gracias TorrenTherian arcano, gracias a ti y tus guias ahora tengo todos los oficios al nivel 200, los cuales subi utilizando las mejores y mas eficientes recetas, gane kamas, mi personaje es nivel mega 156769, tengo un magister en prevencion de riesgos, vivo en francia, trabajo para ankama games, tengo codigo de creador, trabajo para riot g"
-            ]
-          },
-          "confirmation": {
-            "count": 2,
-            "examples": [
-              "Muchas gracias TorrenTherian arcano, gracias a ti y tus guias ahora tengo todos los oficios al nivel 200, los cuales subi utilizando las mejores y mas eficientes recetas, gane kamas, mi personaje es nivel mega 156769, tengo un magister en prevencion de riesgos, vivo en francia, trabajo para ankama games, tengo codigo de creador, trabajo para riot g",
-              "hola BOSS tambien puedes enseñarnos como configurar correctamente la xp de 100% o 150 % o 200% de bonus en xp de oficios para que todos sepamos gracias cultura dofusioana"
-            ]
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 64.6,
+      "score": 64.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -620,7 +615,7 @@
       "channel": "tem-pe",
       "date": "2026-12-02T04:30:31Z",
       "url": "https://www.youtube.com/watch?v=YKPvWoTw_rE",
-      "views": 6,
+      "views": 7,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -659,7 +654,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 63.8,
+      "score": 62.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -669,7 +664,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-05T17:01:38Z",
       "url": "https://www.youtube.com/watch?v=1TPcNEqMQIE",
-      "views": 8942,
+      "views": 9282,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -690,7 +685,7 @@
       "monocompte": false,
       "commentaires": {
         "status": "echantillon",
-        "analysed": 9,
+        "analysed": 10,
         "signals": {
           "attention": {
             "count": 0,
@@ -710,32 +705,32 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 60.2,
+      "score": 58.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
-      "id": "-kXfGPdX9e8",
-      "title": "150 000 → 3 MILLIONS de kamas : Le familier le plus rentable de Dofus 3",
-      "description": "Des familiers qu'on obtient contre des ressources et qu'on revend à l'HDV : le Tatouf m'a coûté environ 150 000 kamas de ...",
-      "channel": "Pilougah",
-      "date": "2026-11-29T15:00:07Z",
-      "url": "https://www.youtube.com/watch?v=-kXfGPdX9e8",
-      "views": 15569,
+      "id": "7IDWyARMV18",
+      "title": "Les ALMANAX à NE SURTOUT PAS RATER en DÉCEMBRE sur DOFUS !",
+      "description": "Quels sont les MEILLEURS ALMANAX en décembre 2026 sur DOFUS Unity ? Entre les économies sur les crafts, les bonus ...",
+      "channel": "Tenmalexis",
+      "date": "2026-11-27T17:00:16Z",
+      "url": "https://www.youtube.com/watch?v=7IDWyARMV18",
+      "views": 3959,
       "source": "YouTube",
       "source_platform": "youtube",
-      "source_format": "court",
+      "source_format": "video",
       "source_type": "video",
-      "langue": "fr-FR",
-      "duration_seconds": 74,
+      "langue": "fr",
+      "duration_seconds": 515,
       "detail": {
         "categorie": "Astuces kamas",
-        "resume_source": "Des familiers qu'on obtient contre des ressources et qu'on revend à l'HDV : le Tatouf m'a coûté environ 150 000 kamas de ...",
+        "resume_source": "Quels sont les MEILLEURS ALMANAX en décembre 2026 sur DOFUS Unity ? Entre les économies sur les crafts, les bonus ...",
         "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
         "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
         "budget": "Inconnu; verifier les prix sur Dakal.",
         "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
         "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr-FR",
+        "langue": "fr",
         "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
       },
       "monocompte": false,
@@ -745,7 +740,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 58.4,
+      "score": 57.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -817,28 +812,28 @@
       "score": 57
     },
     {
-      "id": "lh-XNOwZdOM",
-      "title": "Kamas en dofus para todo tipo de nivel_tip_de_kamas_con_tempe",
-      "description": "si quieres hacer mazmorras y cositas en el juego envia mp a mi pj tem-pe ¡Vamos con un cosejito para kamas en DOFUS Unity ...",
-      "channel": "tem-pe",
-      "date": "2026-11-27T01:30:39Z",
-      "url": "https://www.youtube.com/watch?v=lh-XNOwZdOM",
-      "views": 18,
+      "id": "-kXfGPdX9e8",
+      "title": "150 000 → 3 MILLIONS de kamas : Le familier le plus rentable de Dofus 3",
+      "description": "Des familiers qu'on obtient contre des ressources et qu'on revend à l'HDV : le Tatouf m'a coûté environ 150 000 kamas de ...",
+      "channel": "Pilougah",
+      "date": "2026-11-29T15:00:07Z",
+      "url": "https://www.youtube.com/watch?v=-kXfGPdX9e8",
+      "views": 15993,
       "source": "YouTube",
       "source_platform": "youtube",
-      "source_format": "video",
+      "source_format": "court",
       "source_type": "video",
-      "langue": "es",
-      "duration_seconds": 271,
+      "langue": "fr-FR",
+      "duration_seconds": 74,
       "detail": {
         "categorie": "Astuces kamas",
-        "resume_source": "si quieres hacer mazmorras y cositas en el juego envia mp a mi pj tem-pe ¡Vamos con un cosejito para kamas en DOFUS Unity ...",
+        "resume_source": "Des familiers qu'on obtient contre des ressources et qu'on revend à l'HDV : le Tatouf m'a coûté environ 150 000 kamas de ...",
         "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
         "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
         "budget": "Inconnu; verifier les prix sur Dakal.",
         "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
         "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "es",
+        "langue": "fr-FR",
         "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
       },
       "monocompte": false,
@@ -848,7 +843,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 56.1,
+      "score": 56.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -858,7 +853,7 @@
       "channel": "Freezer",
       "date": "2026-11-28T14:27:40Z",
       "url": "https://www.youtube.com/watch?v=le46_In6oOw",
-      "views": 3378,
+      "views": 3416,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -883,7 +878,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 55.1,
+      "score": 53.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     }
   ],
