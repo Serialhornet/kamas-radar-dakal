@@ -1,6 +1,6 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-12-12T16:58:48.393491+00:00",
+  "updated_at": "2026-12-13T08:41:27.667845+00:00",
   "items": [
     {
       "id": "wN-49jWXXGQ",
@@ -9,7 +9,7 @@
       "channel": "Omnifus",
       "date": "2026-12-12T06:30:03Z",
       "url": "https://www.youtube.com/watch?v=wN-49jWXXGQ",
-      "views": 347,
+      "views": 650,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -19,104 +19,6 @@
       "detail": {
         "categorie": "Craft / métiers",
         "resume_source": "Analyse du marché et HDV automatique sur Dofus Unity avec Fabrifus. Analyse du marché de ton serveur en temps réel : craft, ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 0,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 112.0,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "9lbFqGQAjwU",
-      "title": "Speed farm île de Noel | DOFUS UNITY | Butin 8 | 24m kamas en 1h30 | Présentation du stuff opti",
-      "description": "",
-      "channel": "Bigott",
-      "date": "2026-12-06T13:10:49Z",
-      "url": "https://www.youtube.com/watch?v=9lbFqGQAjwU",
-      "views": 1731,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "court",
-      "source_type": "video",
-      "langue": "fr",
-      "duration_seconds": 159,
-      "detail": {
-        "categorie": "Farm / drop",
-        "resume_source": "Description absente.",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 2,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 102.0,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "b6dG5p5kB-Q",
-      "title": "Speed Farm cadeaux de Noel | Butin 8 | DOFUS UNITY | 24m Kamas en 1h30",
-      "description": "",
-      "channel": "Bigott",
-      "date": "2026-12-05T02:16:41Z",
-      "url": "https://www.youtube.com/watch?v=b6dG5p5kB-Q",
-      "views": 846,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "court",
-      "source_type": "video",
-      "langue": "fr",
-      "duration_seconds": 103,
-      "detail": {
-        "categorie": "Farm / drop",
-        "resume_source": "Description absente.",
         "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
         "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
         "budget": "Inconnu; verifier les prix sur Dakal.",
@@ -146,7 +48,77 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 100.7,
+      "score": 110.7,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "9lbFqGQAjwU",
+      "title": "Speed farm île de Noel | DOFUS UNITY | Butin 8 | 24m kamas en 1h30 | Présentation du stuff opti",
+      "description": "",
+      "channel": "Bigott",
+      "date": "2026-12-06T13:10:49Z",
+      "url": "https://www.youtube.com/watch?v=9lbFqGQAjwU",
+      "views": 1835,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 159,
+      "detail": {
+        "categorie": "Farm / drop",
+        "resume_source": "Description absente.",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
+      },
+      "score": 100.9,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "b6dG5p5kB-Q",
+      "title": "Speed Farm cadeaux de Noel | Butin 8 | DOFUS UNITY | 24m Kamas en 1h30",
+      "description": "",
+      "channel": "Bigott",
+      "date": "2026-12-05T02:16:41Z",
+      "url": "https://www.youtube.com/watch?v=b6dG5p5kB-Q",
+      "views": 885,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 103,
+      "detail": {
+        "categorie": "Farm / drop",
+        "resume_source": "Description absente.",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
+      },
+      "score": 99.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -156,7 +128,7 @@
       "channel": "Pilougah",
       "date": "2026-11-22T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=iCac7MB9nrc",
-      "views": 1084,
+      "views": 1085,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -181,7 +153,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 90.8,
+      "score": 89.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -191,7 +163,7 @@
       "channel": "Rocherena",
       "date": "2026-12-10T21:25:43Z",
       "url": "https://www.youtube.com/watch?v=ns5WoYjVrz0",
-      "views": 652,
+      "views": 663,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -230,7 +202,242 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 85.6,
+      "score": 84.6,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "i3Od5ntCGhc",
+      "title": "¡SORTEO DE 20 MILLONES DE KAMAS en DOFUS 3.8!",
+      "description": "En este pequeño video te traigo un sorteo de kamas en DOFUS 3! Celebrando el apoyo y la Nawidad 2026, haremos este sorteo ...",
+      "channel": "Flynn Dofus",
+      "date": "2026-12-12T19:22:51Z",
+      "url": "https://www.youtube.com/watch?v=i3Od5ntCGhc",
+      "views": 195,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "es",
+      "duration_seconds": 106,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "En este pequeño video te traigo un sorteo de kamas en DOFUS 3! Celebrando el apoyo y la Nawidad 2026, haremos este sorteo ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "es",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 20,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 1,
+            "examples": [
+              "Buenas kamas que no caen mal para comprar par de runas :3"
+            ]
+          },
+          "confirmation": {
+            "count": 1,
+            "examples": [
+              "Gracias que bueno broooo🎉"
+            ]
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 83.0,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "aFITE-d5WEo",
+      "title": "Farm Nowel en Sadi + Cra ! Ca fait énormément de Kamas ! - Dofus 3.7",
+      "description": "Dofus farm ile nowel On profite de la dernière semaine de la team Sadi pour tester l'île de nowel, sauf qu'au lieu de prendre un ...",
+      "channel": "DamsShiro",
+      "date": "2026-12-02T15:30:24Z",
+      "url": "https://www.youtube.com/watch?v=aFITE-d5WEo",
+      "views": 7119,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 1445,
+      "detail": {
+        "categorie": "Farm / drop",
+        "resume_source": "Dofus farm ile nowel On profite de la dernière semaine de la team Sadi pour tester l'île de nowel, sauf qu'au lieu de prendre un ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
+      },
+      "score": 80.8,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "ZtuZRa0qk8k",
+      "title": "J'ai BRISÉ les NOUVEAUX ITEMS de DOFUS 3.8 avant tout le monde ! (4000% de COEFF)",
+      "description": "La mise à jour 3.8 de DOFUS vient de sortir avec l'extension Bellaphone, et j'ai voulu être le premier du serveur à briser ses ...",
+      "channel": "Milo : Dofus Forgemagie",
+      "date": "2026-12-10T13:54:35Z",
+      "url": "https://www.youtube.com/watch?v=ZtuZRa0qk8k",
+      "views": 4136,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 700,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "La mise à jour 3.8 de DOFUS vient de sortir avec l'extension Bellaphone, et j'ai voulu être le premier du serveur à briser ses ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 7,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 80.7,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "Au_YywmCEog",
+      "title": "NOWEL fait EXPLOSER le PRIX de ces ITEMS sur DOFUS ! #dofus #dofusunity #kamas",
+      "description": "NOWEL fait EXPLOSER le PRIX de ces ITEMS sur DOFUS ! #dofus #dofusunity #kamas.",
+      "channel": "Tenmalexis",
+      "date": "2026-12-12T17:00:03Z",
+      "url": "https://www.youtube.com/watch?v=Au_YywmCEog",
+      "views": 2607,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 73,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "NOWEL fait EXPLOSER le PRIX de ces ITEMS sur DOFUS ! #dofus #dofusunity #kamas.",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 1,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 80.4,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "cLUi8HDTCOg",
+      "title": "Élevage dragodinde auto Dofus Unity en 1 clic 🐉 #dofus #botdofus #dofus3 #kamas #dofusunity",
+      "description": "Élevage de dragodindes automatique sur Dofus Unity avec Dragofus. Captures, enclos, accouplements, clones, extractions : tout ...",
+      "channel": "Omnifus",
+      "date": "2026-12-11T06:30:07Z",
+      "url": "https://www.youtube.com/watch?v=cLUi8HDTCOg",
+      "views": 524,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 23,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Élevage de dragodindes automatique sur Dofus Unity avec Dragofus. Captures, enclos, accouplements, clones, extractions : tout ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 1,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 80.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -240,7 +447,7 @@
       "channel": "Undefaul 26  (Unity)  ",
       "date": "2026-12-12T05:00:13Z",
       "url": "https://www.youtube.com/watch?v=1DBbrw6jhkg",
-      "views": 1309,
+      "views": 2190,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -279,140 +486,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 81.9,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "ZtuZRa0qk8k",
-      "title": "J'ai BRISÉ les NOUVEAUX ITEMS de DOFUS 3.8 avant tout le monde ! (4000% de COEFF)",
-      "description": "La mise à jour 3.8 de DOFUS vient de sortir avec l'extension Bellaphone, et j'ai voulu être le premier du serveur à briser ses ...",
-      "channel": "Milo : Dofus Forgemagie",
-      "date": "2026-12-10T13:54:35Z",
-      "url": "https://www.youtube.com/watch?v=ZtuZRa0qk8k",
-      "views": 3948,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "fr",
-      "duration_seconds": 700,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "La mise à jour 3.8 de DOFUS vient de sortir avec l'extension Bellaphone, et j'ai voulu être le premier du serveur à briser ses ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 6,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 81.9,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "aFITE-d5WEo",
-      "title": "Farm Nowel en Sadi + Cra ! Ca fait énormément de Kamas ! - Dofus 3.7",
-      "description": "Dofus farm ile nowel On profite de la dernière semaine de la team Sadi pour tester l'île de nowel, sauf qu'au lieu de prendre un ...",
-      "channel": "DamsShiro",
-      "date": "2026-12-02T15:30:24Z",
-      "url": "https://www.youtube.com/watch?v=aFITE-d5WEo",
-      "views": 6973,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "fr",
-      "duration_seconds": 1445,
-      "detail": {
-        "categorie": "Farm / drop",
-        "resume_source": "Dofus farm ile nowel On profite de la dernière semaine de la team Sadi pour tester l'île de nowel, sauf qu'au lieu de prendre un ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "non_analyses",
-        "analysed": 0,
-        "signals": {},
-        "examples": []
-      },
-      "score": 81.9,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "cLUi8HDTCOg",
-      "title": "Élevage dragodinde auto Dofus Unity en 1 clic 🐉 #dofus #botdofus #dofus3 #kamas #dofusunity",
-      "description": "Élevage de dragodindes automatique sur Dofus Unity avec Dragofus. Captures, enclos, accouplements, clones, extractions : tout ...",
-      "channel": "Omnifus",
-      "date": "2026-12-11T06:30:07Z",
-      "url": "https://www.youtube.com/watch?v=cLUi8HDTCOg",
-      "views": 276,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "court",
-      "source_type": "video",
-      "langue": "fr",
-      "duration_seconds": 23,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Élevage de dragodindes automatique sur Dofus Unity avec Dragofus. Captures, enclos, accouplements, clones, extractions : tout ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 0,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 81.6,
+      "score": 80.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -422,7 +496,7 @@
       "channel": "Pilougah",
       "date": "2026-12-06T15:00:06Z",
       "url": "https://www.youtube.com/watch?v=uT4F4MuelkQ",
-      "views": 2975,
+      "views": 2996,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -463,7 +537,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 80.9,
+      "score": 79.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -473,7 +547,7 @@
       "channel": "DropDadouTV",
       "date": "2026-12-10T17:00:01Z",
       "url": "https://www.youtube.com/watch?v=KtJizhrpnyk",
-      "views": 368,
+      "views": 385,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -512,7 +586,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 80.6,
+      "score": 79.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -522,7 +596,7 @@
       "channel": "Pilougah",
       "date": "2026-12-10T16:00:02Z",
       "url": "https://www.youtube.com/watch?v=4TIhuDthOKg",
-      "views": 869,
+      "views": 942,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -543,7 +617,7 @@
       "monocompte": false,
       "commentaires": {
         "status": "echantillon",
-        "analysed": 0,
+        "analysed": 1,
         "signals": {
           "attention": {
             "count": 0,
@@ -561,7 +635,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 80.1,
+      "score": 79.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -571,7 +645,7 @@
       "channel": "Pilougah",
       "date": "2026-12-07T16:00:26Z",
       "url": "https://www.youtube.com/shorts/AKd-7Azgdro",
-      "views": 1378,
+      "views": 1499,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -610,7 +684,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 75.1,
+      "score": 74.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -620,7 +694,7 @@
       "channel": "Pilougah",
       "date": "2026-12-03T16:00:16Z",
       "url": "https://www.youtube.com/watch?v=f7mHTWqASzM",
-      "views": 1157,
+      "views": 1164,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -645,7 +719,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 74.3,
+      "score": 73.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -655,7 +729,7 @@
       "channel": "Shallo ",
       "date": "2026-12-09T17:00:34Z",
       "url": "https://www.youtube.com/watch?v=wL-RgH3zsio",
-      "views": 1567,
+      "views": 1780,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -694,7 +768,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 73.9,
+      "score": 72.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -806,7 +880,7 @@
       "channel": "Pilougah",
       "date": "2026-11-29T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=-kXfGPdX9e8",
-      "views": 17007,
+      "views": 17187,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -831,7 +905,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 52.4,
+      "score": 51.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     }
   ],
