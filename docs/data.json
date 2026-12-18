@@ -1,6 +1,6 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-12-18T08:25:11.940865+00:00",
+  "updated_at": "2026-12-18T18:59:14.649508+00:00",
   "items": [
     {
       "id": "-684zn--lok",
@@ -9,7 +9,7 @@
       "channel": "Pilougah",
       "date": "2026-12-13T15:00:34Z",
       "url": "https://www.youtube.com/watch?v=-684zn--lok",
-      "views": 5321,
+      "views": 5394,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -50,7 +50,58 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 109.6,
+      "score": 108.9,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "nO80O1x7Rwg",
+      "title": "NOUVELLE TECHNIQUE FARM PVM, BELLAPHONE FOURBE SUR DOFUS 3.8",
+      "description": "Dans cette vidéo je teste une nouvelle technique pour farm des kamas en PVM sur DOFUS 3.8 en littéralement 2 sorts comme les ...",
+      "channel": "Timtoobias",
+      "date": "2026-12-18T16:30:09Z",
+      "url": "https://www.youtube.com/watch?v=nO80O1x7Rwg",
+      "views": 257,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 879,
+      "detail": {
+        "categorie": "Farm / drop",
+        "resume_source": "Dans cette vidéo je teste une nouvelle technique pour farm des kamas en PVM sur DOFUS 3.8 en littéralement 2 sorts comme les ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 3,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 1,
+            "examples": [
+              "Merci, monter chasseur sera beaucoup plus simple maintenant"
+            ]
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 103.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -60,7 +111,7 @@
       "channel": "Omnifus",
       "date": "2026-12-12T06:30:03Z",
       "url": "https://www.youtube.com/watch?v=wN-49jWXXGQ",
-      "views": 833,
+      "views": 834,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -99,7 +150,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 103.0,
+      "score": 102.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -109,7 +160,7 @@
       "channel": "Pilougah",
       "date": "2026-12-15T17:36:15Z",
       "url": "https://www.youtube.com/watch?v=uxTju2nX3ck",
-      "views": 6895,
+      "views": 7069,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -150,7 +201,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 102.2,
+      "score": 101.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -199,7 +250,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 96.8,
+      "score": 96.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -209,7 +260,7 @@
       "channel": "Rocherena",
       "date": "2026-12-15T21:10:26Z",
       "url": "https://www.youtube.com/watch?v=Ik4vbemw9ec",
-      "views": 1279,
+      "views": 1308,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -250,7 +301,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 84.0,
+      "score": 83.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -260,7 +311,7 @@
       "channel": "1kamas",
       "date": "2026-12-16T17:45:42Z",
       "url": "https://www.youtube.com/shorts/lm4anqgbdu4",
-      "views": 230,
+      "views": 233,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -299,7 +350,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 81.4,
+      "score": 80.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -309,7 +360,7 @@
       "channel": "1kamas",
       "date": "2026-12-14T13:55:55Z",
       "url": "https://www.youtube.com/shorts/dxmRDccWImo",
-      "views": 1391,
+      "views": 1396,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -348,7 +399,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 77.0,
+      "score": 76.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -358,7 +409,7 @@
       "channel": "Omnifus",
       "date": "2026-12-14T07:00:15Z",
       "url": "https://www.youtube.com/watch?v=dpMwESv466I",
-      "views": 1192,
+      "views": 1196,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -397,7 +448,58 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 76.7,
+      "score": 76.1,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "thQmOtehnCA",
+      "title": "¡De 3 a 5 MILLONES de KAMAS en 5 MINUTOS en DOFUS! 💰 | Guía de Kamas",
+      "description": "Hoy vamos a generar millones de Kamas aprovechando la miel del Huini Golosote! En esta guía de DOFUS Unity te muestro ...",
+      "channel": "Shallo ",
+      "date": "2026-12-18T13:45:30Z",
+      "url": "https://www.youtube.com/watch?v=thQmOtehnCA",
+      "views": 64,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "es",
+      "duration_seconds": 817,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Hoy vamos a generar millones de Kamas aprovechando la miel del Huini Golosote! En esta guía de DOFUS Unity te muestro ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "es",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 1,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 1,
+            "examples": [
+              "tambien es rentable hacer 5 busquedas del tesoro y vender el recurso ya te haces unos 10mk por si no tienen el oficio para craftear el item"
+            ]
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 74.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -407,7 +509,7 @@
       "channel": "Noob Vétéran TV ",
       "date": "2026-12-17T17:48:08Z",
       "url": "https://www.youtube.com/watch?v=yE_0hkgOgqY",
-      "views": 4,
+      "views": 108,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -446,7 +548,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 74.1,
+      "score": 73.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -456,7 +558,7 @@
       "channel": "Milo : Dofus Forgemagie",
       "date": "2026-12-10T13:54:35Z",
       "url": "https://www.youtube.com/watch?v=ZtuZRa0qk8k",
-      "views": 4560,
+      "views": 4576,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -481,7 +583,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 72.8,
+      "score": 72.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -491,7 +593,7 @@
       "channel": "Omnifus",
       "date": "2026-12-11T06:30:07Z",
       "url": "https://www.youtube.com/watch?v=cLUi8HDTCOg",
-      "views": 628,
+      "views": 635,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -511,26 +613,12 @@
       },
       "monocompte": false,
       "commentaires": {
-        "status": "echantillon",
-        "analysed": 1,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
       },
-      "score": 72.8,
+      "score": 72.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -540,7 +628,7 @@
       "channel": "Pilougah",
       "date": "2026-12-06T15:00:06Z",
       "url": "https://www.youtube.com/watch?v=uT4F4MuelkQ",
-      "views": 3149,
+      "views": 3154,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -565,56 +653,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 72.3,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "1DBbrw6jhkg",
-      "title": "Cómo ganar más de 80 millones de kamas en Dofus #dofus",
-      "description": "Bienvenidos a Undefaul 26! En este canal encontrarás contenido exclusivo sobre Dofus Unity, donde exploramos las novedades, ...",
-      "channel": "Undefaul 26  (Unity)  ",
-      "date": "2026-12-12T05:00:13Z",
-      "url": "https://www.youtube.com/watch?v=1DBbrw6jhkg",
-      "views": 2693,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "court",
-      "source_type": "video",
-      "langue": "es",
-      "duration_seconds": 47,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Bienvenidos a Undefaul 26! En este canal encontrarás contenido exclusivo sobre Dofus Unity, donde exploramos las novedades, ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "es",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 0,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 72.1,
+      "score": 71.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -624,7 +663,7 @@
       "channel": "Pilougah",
       "date": "2026-12-10T16:00:02Z",
       "url": "https://www.youtube.com/watch?v=4TIhuDthOKg",
-      "views": 1109,
+      "views": 1123,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -649,7 +688,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 71.4,
+      "score": 70.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -659,7 +698,7 @@
       "channel": "Tenmalexis",
       "date": "2026-12-12T17:00:03Z",
       "url": "https://www.youtube.com/watch?v=Au_YywmCEog",
-      "views": 4843,
+      "views": 4868,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -698,7 +737,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 70.7,
+      "score": 70.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -742,7 +781,7 @@
       "channel": "Pilougah",
       "date": "2026-12-07T16:00:26Z",
       "url": "https://www.youtube.com/shorts/AKd-7Azgdro",
-      "views": 1780,
+      "views": 1781,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -767,7 +806,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 66.2,
+      "score": 65.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -845,7 +884,7 @@
       "channel": "Pilougah",
       "date": "2026-11-29T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=-kXfGPdX9e8",
-      "views": 22463,
+      "views": 23133,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -870,7 +909,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 38.4,
+      "score": 37.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     }
   ],
