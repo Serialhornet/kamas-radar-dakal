@@ -1,6 +1,6 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-12-18T23:44:32.103660+00:00",
+  "updated_at": "2026-12-19T08:01:23.173174+00:00",
   "items": [
     {
       "id": "-684zn--lok",
@@ -9,7 +9,7 @@
       "channel": "Pilougah",
       "date": "2026-12-13T15:00:34Z",
       "url": "https://www.youtube.com/watch?v=-684zn--lok",
-      "views": 5411,
+      "views": 5471,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -50,58 +50,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 108.5,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "nO80O1x7Rwg",
-      "title": "NOUVELLE TECHNIQUE FARM PVM, BELLAPHONE FOURBE SUR DOFUS 3.8",
-      "description": "Dans cette vidéo je teste une nouvelle technique pour farm des kamas en PVM sur DOFUS 3.8 en littéralement 2 sorts comme les ...",
-      "channel": "Timtoobias",
-      "date": "2026-12-18T16:30:09Z",
-      "url": "https://www.youtube.com/watch?v=nO80O1x7Rwg",
-      "views": 1080,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "fr",
-      "duration_seconds": 879,
-      "detail": {
-        "categorie": "Farm / drop",
-        "resume_source": "Dans cette vidéo je teste une nouvelle technique pour farm des kamas en PVM sur DOFUS 3.8 en littéralement 2 sorts comme les ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 4,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 1,
-            "examples": [
-              "Merci, monter chasseur sera beaucoup plus simple maintenant"
-            ]
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 102.5,
+      "score": 108.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -111,7 +60,7 @@
       "channel": "Omnifus",
       "date": "2026-12-12T06:30:03Z",
       "url": "https://www.youtube.com/watch?v=wN-49jWXXGQ",
-      "views": 834,
+      "views": 836,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -150,7 +99,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 102.1,
+      "score": 101.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -160,7 +109,7 @@
       "channel": "Pilougah",
       "date": "2026-12-15T17:36:15Z",
       "url": "https://www.youtube.com/watch?v=uxTju2nX3ck",
-      "views": 7144,
+      "views": 7215,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -201,7 +150,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 101.0,
+      "score": 100.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -250,7 +199,60 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 95.8,
+      "score": 95.3,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "nO80O1x7Rwg",
+      "title": "NOUVELLE TECHNIQUE FARM PVM, BELLAPHONE FOURBE SUR DOFUS 3.8",
+      "description": "Dans cette vidéo je teste une nouvelle technique pour farm des kamas en PVM sur DOFUS 3.8 en littéralement 2 sorts comme les ...",
+      "channel": "Timtoobias",
+      "date": "2026-12-18T16:30:09Z",
+      "url": "https://www.youtube.com/watch?v=nO80O1x7Rwg",
+      "views": 2426,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 879,
+      "detail": {
+        "categorie": "Farm / drop",
+        "resume_source": "Dans cette vidéo je teste une nouvelle technique pour farm des kamas en PVM sur DOFUS 3.8 en littéralement 2 sorts comme les ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 6,
+        "signals": {
+          "attention": {
+            "count": 1,
+            "examples": [
+              "hate de voir des team opti comme la sadi avant le nerf qui pourrait OS toute la map t2"
+            ]
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 1,
+            "examples": [
+              "Merci, monter chasseur sera beaucoup plus simple maintenant"
+            ]
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 92.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -260,7 +262,7 @@
       "channel": "Rocherena",
       "date": "2026-12-15T21:10:26Z",
       "url": "https://www.youtube.com/watch?v=Ik4vbemw9ec",
-      "views": 1191,
+      "views": 1210,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -301,7 +303,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 83.1,
+      "score": 82.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -311,7 +313,7 @@
       "channel": "1kamas",
       "date": "2026-12-16T17:45:42Z",
       "url": "https://www.youtube.com/shorts/lm4anqgbdu4",
-      "views": 234,
+      "views": 236,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -350,7 +352,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 80.4,
+      "score": 79.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -360,7 +362,7 @@
       "channel": "1kamas",
       "date": "2026-12-14T13:55:55Z",
       "url": "https://www.youtube.com/shorts/dxmRDccWImo",
-      "views": 1404,
+      "views": 1407,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -399,7 +401,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 76.0,
+      "score": 75.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -409,7 +411,7 @@
       "channel": "Omnifus",
       "date": "2026-12-14T07:00:15Z",
       "url": "https://www.youtube.com/watch?v=dpMwESv466I",
-      "views": 1196,
+      "views": 1201,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -448,7 +450,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 75.8,
+      "score": 75.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -458,7 +460,7 @@
       "channel": "Shallo ",
       "date": "2026-12-18T13:45:30Z",
       "url": "https://www.youtube.com/watch?v=thQmOtehnCA",
-      "views": 168,
+      "views": 401,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -479,7 +481,7 @@
       "monocompte": false,
       "commentaires": {
         "status": "echantillon",
-        "analysed": 1,
+        "analysed": 2,
         "signals": {
           "attention": {
             "count": 0,
@@ -499,7 +501,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 74.2,
+      "score": 73.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -509,7 +511,7 @@
       "channel": "Noob Vétéran TV ",
       "date": "2026-12-17T17:48:08Z",
       "url": "https://www.youtube.com/watch?v=yE_0hkgOgqY",
-      "views": 144,
+      "views": 250,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -548,7 +550,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 73.0,
+      "score": 72.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -558,7 +560,7 @@
       "channel": "Milo : Dofus Forgemagie",
       "date": "2026-12-10T13:54:35Z",
       "url": "https://www.youtube.com/watch?v=ZtuZRa0qk8k",
-      "views": 4579,
+      "views": 4590,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -583,7 +585,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 71.8,
+      "score": 71.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -593,7 +595,7 @@
       "channel": "Omnifus",
       "date": "2026-12-11T06:30:07Z",
       "url": "https://www.youtube.com/watch?v=cLUi8HDTCOg",
-      "views": 637,
+      "views": 641,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -618,7 +620,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 71.8,
+      "score": 71.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -628,7 +630,7 @@
       "channel": "Pilougah",
       "date": "2026-12-06T15:00:06Z",
       "url": "https://www.youtube.com/watch?v=uT4F4MuelkQ",
-      "views": 3156,
+      "views": 3160,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -653,7 +655,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 71.3,
+      "score": 70.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -663,7 +665,7 @@
       "channel": "Pilougah",
       "date": "2026-12-10T16:00:02Z",
       "url": "https://www.youtube.com/watch?v=4TIhuDthOKg",
-      "views": 1128,
+      "views": 1132,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -688,7 +690,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 70.4,
+      "score": 69.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -698,7 +700,7 @@
       "channel": "Tenmalexis",
       "date": "2026-12-12T17:00:03Z",
       "url": "https://www.youtube.com/watch?v=Au_YywmCEog",
-      "views": 4876,
+      "views": 4903,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -737,7 +739,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 69.7,
+      "score": 69.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -781,7 +783,7 @@
       "channel": "Pilougah",
       "date": "2026-12-07T16:00:26Z",
       "url": "https://www.youtube.com/shorts/AKd-7Azgdro",
-      "views": 1781,
+      "views": 1785,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -806,7 +808,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 65.2,
+      "score": 64.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -884,7 +886,7 @@
       "channel": "Pilougah",
       "date": "2026-11-29T15:00:07Z",
       "url": "https://www.youtube.com/watch?v=-kXfGPdX9e8",
-      "views": 23429,
+      "views": 23909,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -909,7 +911,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 36.5,
+      "score": 35.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     }
   ],
