@@ -1,6 +1,6 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-12-20T08:18:57.063962+00:00",
+  "updated_at": "2026-12-20T18:33:06.076042+00:00",
   "items": [
     {
       "id": "rlObP3Qg5GQ",
@@ -9,7 +9,7 @@
       "channel": "Pilougah",
       "date": "2026-12-19T15:00:06Z",
       "url": "https://www.youtube.com/watch?v=rlObP3Qg5GQ",
-      "views": 265,
+      "views": 338,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -48,7 +48,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 111.7,
+      "score": 110.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -58,7 +58,7 @@
       "channel": "Pilougah",
       "date": "2026-12-13T15:00:34Z",
       "url": "https://www.youtube.com/watch?v=-684zn--lok",
-      "views": 5545,
+      "views": 5580,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -78,28 +78,12 @@
       },
       "monocompte": true,
       "commentaires": {
-        "status": "echantillon",
-        "analysed": 3,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 1,
-            "examples": [
-              "Salut bro gg , je veux commencer une aventure pour avoir les 6 dofus + 20k succès en mono mais je sais pas du tt sur quoi partir tu peut m'aider et tu aurais fais quel classe toi merci"
-            ]
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
       },
-      "score": 106.4,
+      "score": 105.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -134,7 +118,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 100.0,
+      "score": 99.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -144,7 +128,7 @@
       "channel": "Pilougah",
       "date": "2026-12-15T17:36:15Z",
       "url": "https://www.youtube.com/watch?v=uxTju2nX3ck",
-      "views": 7430,
+      "views": 7514,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -185,7 +169,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 98.7,
+      "score": 97.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -195,7 +179,7 @@
       "channel": "KamaFia Shop",
       "date": "2026-12-14T21:43:25Z",
       "url": "https://www.youtube.com/watch?v=tk3g_iablj8",
-      "views": 74,
+      "views": 76,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -234,7 +218,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 93.8,
+      "score": 93.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -244,7 +228,7 @@
       "channel": "Timtoobias",
       "date": "2026-12-18T16:30:09Z",
       "url": "https://www.youtube.com/watch?v=nO80O1x7Rwg",
-      "views": 4745,
+      "views": 5562,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -288,7 +272,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 88.8,
+      "score": 87.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -298,7 +282,7 @@
       "channel": "Rocherena",
       "date": "2026-12-19T19:05:38Z",
       "url": "https://www.youtube.com/watch?v=oPFMiXbx2Ec",
-      "views": 181,
+      "views": 277,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -319,7 +303,7 @@
       "monocompte": false,
       "commentaires": {
         "status": "echantillon",
-        "analysed": 0,
+        "analysed": 1,
         "signals": {
           "attention": {
             "count": 0,
@@ -337,7 +321,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 88.0,
+      "score": 87.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -347,7 +331,7 @@
       "channel": "Dosoft",
       "date": "2026-12-20T04:29:08Z",
       "url": "https://www.youtube.com/watch?v=vxHwxYVL26U",
-      "views": 13,
+      "views": 48,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -388,7 +372,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 83.7,
+      "score": 83.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -398,7 +382,7 @@
       "channel": "Rocherena",
       "date": "2026-12-15T21:10:26Z",
       "url": "https://www.youtube.com/watch?v=Ik4vbemw9ec",
-      "views": 1232,
+      "views": 1237,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -439,7 +423,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 81.1,
+      "score": 80.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -488,7 +472,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 78.4,
+      "score": 77.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -498,7 +482,7 @@
       "channel": "Omnifus",
       "date": "2026-12-14T07:00:15Z",
       "url": "https://www.youtube.com/watch?v=dpMwESv466I",
-      "views": 1207,
+      "views": 1209,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -537,7 +521,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 73.7,
+      "score": 73.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -547,7 +531,7 @@
       "channel": "Shallo ",
       "date": "2026-12-18T13:45:30Z",
       "url": "https://www.youtube.com/watch?v=thQmOtehnCA",
-      "views": 749,
+      "views": 893,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -590,7 +574,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 71.6,
+      "score": 70.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -600,7 +584,7 @@
       "channel": "Noob Vétéran TV ",
       "date": "2026-12-17T17:48:08Z",
       "url": "https://www.youtube.com/watch?v=yE_0hkgOgqY",
-      "views": 337,
+      "views": 490,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -639,7 +623,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 70.8,
+      "score": 70.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -649,7 +633,7 @@
       "channel": "Milo : Dofus Forgemagie",
       "date": "2026-12-10T13:54:35Z",
       "url": "https://www.youtube.com/watch?v=ZtuZRa0qk8k",
-      "views": 4640,
+      "views": 4659,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -674,77 +658,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 69.7,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "cLUi8HDTCOg",
-      "title": "Élevage dragodinde auto Dofus Unity en 1 clic 🐉 #dofus #botdofus #dofus3 #kamas #dofusunity",
-      "description": "Élevage de dragodindes automatique sur Dofus Unity avec Dragofus. Captures, enclos, accouplements, clones, extractions : tout ...",
-      "channel": "Omnifus",
-      "date": "2026-12-11T06:30:07Z",
-      "url": "https://www.youtube.com/watch?v=cLUi8HDTCOg",
-      "views": 655,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "court",
-      "source_type": "video",
-      "langue": "fr",
-      "duration_seconds": 23,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Élevage de dragodindes automatique sur Dofus Unity avec Dragofus. Captures, enclos, accouplements, clones, extractions : tout ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "non_analyses",
-        "analysed": 0,
-        "signals": {},
-        "examples": []
-      },
-      "score": 69.7,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "uT4F4MuelkQ",
-      "title": "3M de KAMAS par HEURE en capturant un BOSS sur DOFUS (Astuce Kamas Monocompte)",
-      "description": "Je te montre comment je fais environ 3 millions de kamas par heure sur Dofus 3 en monocompte : je capture l'âme du Skeunk, ...",
-      "channel": "Pilougah",
-      "date": "2026-12-06T15:00:06Z",
-      "url": "https://www.youtube.com/watch?v=uT4F4MuelkQ",
-      "views": 3169,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "fr-FR",
-      "duration_seconds": 864,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Je te montre comment je fais environ 3 millions de kamas par heure sur Dofus 3 en monocompte : je capture l'âme du Skeunk, ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr-FR",
-        "compatibilite_mono": "Mention monocompte / solo / Dakal dans la source"
-      },
-      "monocompte": true,
-      "commentaires": {
-        "status": "non_analyses",
-        "analysed": 0,
-        "signals": {},
-        "examples": []
-      },
-      "score": 69.2,
+      "score": 69.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -782,13 +696,48 @@
       "score": 69
     },
     {
+      "id": "uT4F4MuelkQ",
+      "title": "3M de KAMAS par HEURE en capturant un BOSS sur DOFUS (Astuce Kamas Monocompte)",
+      "description": "Je te montre comment je fais environ 3 millions de kamas par heure sur Dofus 3 en monocompte : je capture l'âme du Skeunk, ...",
+      "channel": "Pilougah",
+      "date": "2026-12-06T15:00:06Z",
+      "url": "https://www.youtube.com/watch?v=uT4F4MuelkQ",
+      "views": 3176,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "fr-FR",
+      "duration_seconds": 864,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Je te montre comment je fais environ 3 millions de kamas par heure sur Dofus 3 en monocompte : je capture l'âme du Skeunk, ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr-FR",
+        "compatibilite_mono": "Mention monocompte / solo / Dakal dans la source"
+      },
+      "monocompte": true,
+      "commentaires": {
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
+      },
+      "score": 68.6,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
       "id": "AKd-7Azgdro",
       "title": "3M de KAMAS par HEURE en capturant un BOSS sur DOFUS 🤯 #dofus #dofus3 #shorts",
       "description": "Je capture l'âme du Skeunk, un boss de donjon niveau 120, et je la revends environ 420 000 kamas à l'HDV. Moins de 10 ...",
       "channel": "Pilougah",
       "date": "2026-12-07T16:00:26Z",
       "url": "https://www.youtube.com/shorts/AKd-7Azgdro",
-      "views": 1794,
+      "views": 1796,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -813,7 +762,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 63.2,
+      "score": 62.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -883,6 +832,64 @@
         "examples": []
       },
       "score": 57
+    },
+    {
+      "id": "wW16klOS-6Y",
+      "title": "PL rapidement vos persos LVL 200 (2h30) tout en faisant FULL KAMAS ! - DOFUS 3.8",
+      "description": "PL Dofus 3.8 rentable et rapide Aujourd'hui on s'intéresse à la façon la plus optimale de monter des personnages niveau 200 sur ...",
+      "channel": "DamsShiro",
+      "date": "2026-12-17T16:00:34Z",
+      "url": "https://www.youtube.com/watch?v=wW16klOS-6Y",
+      "views": 8777,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 1226,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "PL Dofus 3.8 rentable et rapide Aujourd'hui on s'intéresse à la façon la plus optimale de monter des personnages niveau 200 sur ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 9,
+        "signals": {
+          "attention": {
+            "count": 3,
+            "examples": [
+              "J'ai farm tout à l'heure, sur 1h j'étais a plutôt 9 cadeau/perso/dj (3 salles), j'ai l'impression que le boost cadeaux a été nerf Ou alors j'ai eu très peu de chance Merci pour ta vidéo !",
+              "Aún está nerf el drop de llaves en la mazmorra?"
+            ]
+          },
+          "prix": {
+            "count": 2,
+            "examples": [
+              "Purée teasing de nouvelles run kamas ! 💸💸",
+              "Le PL qui coût finalement plus chère qu’un nidas super vidéo"
+            ]
+          },
+          "confirmation": {
+            "count": 2,
+            "examples": [
+              "Merci pour la vidéo, à quand la vidéo avec la salle 4 et le boss avec la team ? :)",
+              "J'ai farm tout à l'heure, sur 1h j'étais a plutôt 9 cadeau/perso/dj (3 salles), j'ai l'impression que le boost cadeaux a été nerf Ou alors j'ai eu très peu de chance Merci pour ta vidéo !"
+            ]
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 53.6,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     }
   ],
   "notice": "DOFUS Unity/Dakal; commentaires publics indicatifs; aucune transcription ni verification de prix."
