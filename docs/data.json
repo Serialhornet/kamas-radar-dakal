@@ -1,6 +1,6 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-12-20T23:39:51.223130+00:00",
+  "updated_at": "2026-12-21T09:04:45.712164+00:00",
   "items": [
     {
       "id": "rlObP3Qg5GQ",
@@ -9,7 +9,7 @@
       "channel": "Pilougah",
       "date": "2026-12-19T15:00:06Z",
       "url": "https://www.youtube.com/watch?v=rlObP3Qg5GQ",
-      "views": 385,
+      "views": 439,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -48,7 +48,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 110.6,
+      "score": 109.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -58,7 +58,7 @@
       "channel": "Pilougah",
       "date": "2026-12-13T15:00:34Z",
       "url": "https://www.youtube.com/watch?v=-684zn--lok",
-      "views": 5651,
+      "views": 5687,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -83,7 +83,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 105.3,
+      "score": 104.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -118,7 +118,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 99.1,
+      "score": 98.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -128,7 +128,7 @@
       "channel": "Pilougah",
       "date": "2026-12-15T17:36:15Z",
       "url": "https://www.youtube.com/watch?v=uxTju2nX3ck",
-      "views": 7598,
+      "views": 7716,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -169,7 +169,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 97.5,
+      "score": 96.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -199,26 +199,12 @@
       },
       "monocompte": true,
       "commentaires": {
-        "status": "echantillon",
+        "status": "non_analyses",
         "analysed": 0,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+        "signals": {},
+        "examples": []
       },
-      "score": 92.8,
+      "score": 92.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -228,7 +214,7 @@
       "channel": "Rocherena",
       "date": "2026-12-19T19:05:38Z",
       "url": "https://www.youtube.com/watch?v=oPFMiXbx2Ec",
-      "views": 345,
+      "views": 418,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -267,7 +253,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 86.9,
+      "score": 86.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -277,7 +263,7 @@
       "channel": "Timtoobias",
       "date": "2026-12-18T16:30:09Z",
       "url": "https://www.youtube.com/watch?v=nO80O1x7Rwg",
-      "views": 6355,
+      "views": 6785,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -313,15 +299,64 @@
           "confirmation": {
             "count": 2,
             "examples": [
-              "Hello merci pour la video ! Petite question comment tu a eu le skin de tes ailes ?",
-              "Merci, monter chasseur sera beaucoup plus simple maintenant"
+              "Merci, monter chasseur sera beaucoup plus simple maintenant",
+              "Hello merci pour la video ! Petite question comment tu a eu le skin de tes ailes ?"
             ]
           }
         },
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 86.2,
+      "score": 85.2,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "iIt0Y69W0kk",
+      "title": "uno más #dofus #dofusgameplay #games #dofusunity #gaming #dofusguide #mmorpg #gamer #kamas #gameplay",
+      "description": "uno más para el team !",
+      "channel": "tem-pe",
+      "date": "2026-12-21T01:54:08Z",
+      "url": "https://www.youtube.com/watch?v=iIt0Y69W0kk",
+      "views": 17,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "es",
+      "duration_seconds": 16,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "uno más para el team !",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "es",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 0,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 83.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -331,7 +366,7 @@
       "channel": "Dosoft",
       "date": "2026-12-20T04:29:08Z",
       "url": "https://www.youtube.com/watch?v=vxHwxYVL26U",
-      "views": 71,
+      "views": 86,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -372,7 +407,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 82.7,
+      "score": 82.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -382,7 +417,7 @@
       "channel": "Rocherena",
       "date": "2026-12-15T21:10:26Z",
       "url": "https://www.youtube.com/watch?v=Ik4vbemw9ec",
-      "views": 1245,
+      "views": 1248,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -423,7 +458,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 80.1,
+      "score": 79.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -433,7 +468,7 @@
       "channel": "1kamas",
       "date": "2026-12-16T17:45:42Z",
       "url": "https://www.youtube.com/shorts/lm4anqgbdu4",
-      "views": 240,
+      "views": 243,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -472,7 +507,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 77.4,
+      "score": 76.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -502,26 +537,12 @@
       },
       "monocompte": false,
       "commentaires": {
-        "status": "echantillon",
+        "status": "non_analyses",
         "analysed": 0,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+        "signals": {},
+        "examples": []
       },
-      "score": 72.7,
+      "score": 72.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -531,7 +552,7 @@
       "channel": "Tenmalexis",
       "date": "2026-12-20T17:00:06Z",
       "url": "https://www.youtube.com/watch?v=gmH5KeFXikk",
-      "views": 2449,
+      "views": 3696,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -572,7 +593,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 72.1,
+      "score": 70.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -582,7 +603,7 @@
       "channel": "Shallo ",
       "date": "2026-12-18T13:45:30Z",
       "url": "https://www.youtube.com/watch?v=thQmOtehnCA",
-      "views": 1020,
+      "views": 1084,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -625,7 +646,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 70.4,
+      "score": 69.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -635,7 +656,7 @@
       "channel": "Noob Vétéran TV ",
       "date": "2026-12-17T17:48:08Z",
       "url": "https://www.youtube.com/watch?v=yE_0hkgOgqY",
-      "views": 516,
+      "views": 525,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -674,7 +695,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 69.6,
+      "score": 69.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -718,7 +739,7 @@
       "channel": "Milo : Dofus Forgemagie",
       "date": "2026-12-10T13:54:35Z",
       "url": "https://www.youtube.com/watch?v=ZtuZRa0qk8k",
-      "views": 4664,
+      "views": 4676,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -743,7 +764,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 68.7,
+      "score": 68.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -753,7 +774,7 @@
       "channel": "Pilougah",
       "date": "2026-12-06T15:00:06Z",
       "url": "https://www.youtube.com/watch?v=uT4F4MuelkQ",
-      "views": 3187,
+      "views": 3197,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -778,7 +799,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 68.3,
+      "score": 67.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -788,7 +809,7 @@
       "channel": "Pilougah",
       "date": "2026-12-07T16:00:26Z",
       "url": "https://www.youtube.com/shorts/AKd-7Azgdro",
-      "views": 1797,
+      "views": 1799,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -813,7 +834,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 62.2,
+      "score": 61.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -883,6 +904,64 @@
         "examples": []
       },
       "score": 57
+    },
+    {
+      "id": "wW16klOS-6Y",
+      "title": "PL rapidement vos persos LVL 200 (2h30) tout en faisant FULL KAMAS ! - DOFUS 3.8",
+      "description": "PL Dofus 3.8 rentable et rapide Aujourd'hui on s'intéresse à la façon la plus optimale de monter des personnages niveau 200 sur ...",
+      "channel": "DamsShiro",
+      "date": "2026-12-17T16:00:34Z",
+      "url": "https://www.youtube.com/watch?v=wW16klOS-6Y",
+      "views": 9747,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 1226,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "PL Dofus 3.8 rentable et rapide Aujourd'hui on s'intéresse à la façon la plus optimale de monter des personnages niveau 200 sur ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 9,
+        "signals": {
+          "attention": {
+            "count": 3,
+            "examples": [
+              "J'ai farm tout à l'heure, sur 1h j'étais a plutôt 9 cadeau/perso/dj (3 salles), j'ai l'impression que le boost cadeaux a été nerf Ou alors j'ai eu très peu de chance Merci pour ta vidéo !",
+              "Aún está nerf el drop de llaves en la mazmorra?"
+            ]
+          },
+          "prix": {
+            "count": 2,
+            "examples": [
+              "Purée teasing de nouvelles run kamas ! 💸💸",
+              "Le PL qui coût finalement plus chère qu’un nidas super vidéo"
+            ]
+          },
+          "confirmation": {
+            "count": 2,
+            "examples": [
+              "Merci pour la vidéo, à quand la vidéo avec la salle 4 et le boss avec la team ? :)",
+              "J'ai farm tout à l'heure, sur 1h j'étais a plutôt 9 cadeau/perso/dj (3 salles), j'ai l'impression que le boost cadeaux a été nerf Ou alors j'ai eu très peu de chance Merci pour ta vidéo !"
+            ]
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 51.7,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     }
   ],
   "notice": "DOFUS Unity/Dakal; commentaires publics indicatifs; aucune transcription ni verification de prix."
