@@ -1,6 +1,6 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-12-22T09:05:55.124653+00:00",
+  "updated_at": "2026-12-22T20:27:14.794007+00:00",
   "items": [
     {
       "id": "rlObP3Qg5GQ",
@@ -9,7 +9,7 @@
       "channel": "Pilougah",
       "date": "2026-12-19T15:00:06Z",
       "url": "https://www.youtube.com/watch?v=rlObP3Qg5GQ",
-      "views": 531,
+      "views": 563,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -48,7 +48,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 108.3,
+      "score": 107.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -58,7 +58,7 @@
       "channel": "Pilougah",
       "date": "2026-12-13T15:00:34Z",
       "url": "https://www.youtube.com/watch?v=-684zn--lok",
-      "views": 5726,
+      "views": 5739,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -83,7 +83,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 103.1,
+      "score": 102.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -118,7 +118,42 @@
         "signals": {},
         "examples": []
       },
-      "score": 97.0,
+      "score": 96.3,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "uxTju2nX3ck",
+      "title": "La meilleure pano drop (763 PP) pour farmer sur DOFUS 3 !",
+      "description": "Ma pano PP (763 de prospection) pour farmer la Sève de Tremble en bûcheron sur Dofus 3 : on passe de 1 % à 2,62 % de drop.",
+      "channel": "Pilougah",
+      "date": "2026-12-15T17:36:15Z",
+      "url": "https://www.youtube.com/watch?v=uxTju2nX3ck",
+      "views": 8099,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "fr-FR",
+      "duration_seconds": 92,
+      "detail": {
+        "categorie": "Farm / drop",
+        "resume_source": "Ma pano PP (763 de prospection) pour farmer la Sève de Tremble en bûcheron sur Dofus 3 : on passe de 1 % à 2,62 % de drop.",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr-FR",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
+      },
+      "score": 94.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -128,7 +163,7 @@
       "channel": "Timtoobias",
       "date": "2026-12-18T17:00:08Z",
       "url": "https://www.youtube.com/watch?v=Jkywzf3f0mE",
-      "views": 12020,
+      "views": 12766,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -167,42 +202,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 95.5,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "uxTju2nX3ck",
-      "title": "La meilleure pano drop (763 PP) pour farmer sur DOFUS 3 !",
-      "description": "Ma pano PP (763 de prospection) pour farmer la Sève de Tremble en bûcheron sur Dofus 3 : on passe de 1 % à 2,62 % de drop.",
-      "channel": "Pilougah",
-      "date": "2026-12-15T17:36:15Z",
-      "url": "https://www.youtube.com/watch?v=uxTju2nX3ck",
-      "views": 7973,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "court",
-      "source_type": "video",
-      "langue": "fr-FR",
-      "duration_seconds": 92,
-      "detail": {
-        "categorie": "Farm / drop",
-        "resume_source": "Ma pano PP (763 de prospection) pour farmer la Sève de Tremble en bûcheron sur Dofus 3 : on passe de 1 % à 2,62 % de drop.",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr-FR",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "non_analyses",
-        "analysed": 0,
-        "signals": {},
-        "examples": []
-      },
-      "score": 95.1,
+      "score": 94.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -237,7 +237,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 90.7,
+      "score": 90.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -247,7 +247,7 @@
       "channel": "Rocherena",
       "date": "2026-12-19T19:05:38Z",
       "url": "https://www.youtube.com/watch?v=oPFMiXbx2Ec",
-      "views": 504,
+      "views": 514,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -286,7 +286,154 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 84.6,
+      "score": 83.9,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "h-SYLX_0uf0",
+      "title": "La quête que tout le monde devrait faire chaque jour sur DOFUS !",
+      "description": "Chaque jour sur Dofus 3, une simple dragodinde capturée te rapporte environ 40 000 kamas de plus-value avec la quête ...",
+      "channel": "Pilougah",
+      "date": "2026-12-22T17:14:29Z",
+      "url": "https://www.youtube.com/watch?v=h-SYLX_0uf0",
+      "views": 69,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "fr-FR",
+      "duration_seconds": 53,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Chaque jour sur Dofus 3, une simple dragodinde capturée te rapporte environ 40 000 kamas de plus-value avec la quête ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr-FR",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 0,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 83.7,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "CspZ8xDs84g",
+      "title": "J-3 avant Noël sur Dofus ! 🎄🎁 #Dofus #Shorts",
+      "description": "Plus que 3 jours avant Noël ! Fais-toi plaisir sur Dofus Unity, Retro, Touch ou Wakfu avec 1Kamas.com ⚡ • Dispo 24h/24 et 7j/7 ...",
+      "channel": "1kamas",
+      "date": "2026-12-22T12:32:59Z",
+      "url": "https://www.youtube.com/shorts/CspZ8xDs84g",
+      "views": 1092,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "short",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 11,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Plus que 3 jours avant Noël ! Fais-toi plaisir sur Dofus Unity, Retro, Touch ou Wakfu avec 1Kamas.com ⚡ • Dispo 24h/24 et 7j/7 ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 1,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 82.4,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "iIt0Y69W0kk",
+      "title": "uno más #dofus #dofusgameplay #games #dofusunity #gaming #dofusguide #mmorpg #gamer #kamas #gameplay",
+      "description": "uno más para el team !",
+      "channel": "tem-pe",
+      "date": "2026-12-21T01:54:08Z",
+      "url": "https://www.youtube.com/watch?v=iIt0Y69W0kk",
+      "views": 62,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "es",
+      "duration_seconds": 16,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "uno más para el team !",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "es",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 0,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 81.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -296,7 +443,7 @@
       "channel": "Timtoobias",
       "date": "2026-12-18T16:30:09Z",
       "url": "https://www.youtube.com/watch?v=nO80O1x7Rwg",
-      "views": 8479,
+      "views": 8695,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -341,56 +488,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 82.0,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "iIt0Y69W0kk",
-      "title": "uno más #dofus #dofusgameplay #games #dofusunity #gaming #dofusguide #mmorpg #gamer #kamas #gameplay",
-      "description": "uno más para el team !",
-      "channel": "tem-pe",
-      "date": "2026-12-21T01:54:08Z",
-      "url": "https://www.youtube.com/watch?v=iIt0Y69W0kk",
-      "views": 59,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "court",
-      "source_type": "video",
-      "langue": "es",
-      "duration_seconds": 16,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "uno más para el team !",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "es",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 0,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 82.0,
+      "score": 81.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -400,7 +498,7 @@
       "channel": "Dosoft",
       "date": "2026-12-20T04:29:08Z",
       "url": "https://www.youtube.com/watch?v=vxHwxYVL26U",
-      "views": 91,
+      "views": 105,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -441,7 +539,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 80.6,
+      "score": 79.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -451,7 +549,7 @@
       "channel": "Rocherena",
       "date": "2026-12-15T21:10:26Z",
       "url": "https://www.youtube.com/watch?v=Ik4vbemw9ec",
-      "views": 1261,
+      "views": 1267,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -471,53 +569,37 @@
       },
       "monocompte": false,
       "commentaires": {
-        "status": "echantillon",
-        "analysed": 1,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 1,
-            "examples": [
-              "coucou mon titi viens me doubler mes kamas pour noel je suis bloqué gen 4 😂😂 c'est tatie qui va etre contente de te voir bises amicales tonton"
-            ]
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
       },
-      "score": 78.0,
+      "score": 77.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
-      "id": "lm4anqgbdu4",
-      "title": "Même à Noël, 1Kamas.com reste dispo 24/7 ! 🎄🌿 #Dofus #Shorts",
-      "description": "Pas de coupure pour les fêtes ! ⚡ Retrouve Kamas, Stuffs complets, Objets et Comptes pour Dofus Unity, Retro, Touch et Wakfu ...",
-      "channel": "1kamas",
-      "date": "2026-12-16T17:45:42Z",
-      "url": "https://www.youtube.com/shorts/lm4anqgbdu4",
-      "views": 249,
+      "id": "RTvyxT_GgVA",
+      "title": "KamaKit: The Ultimate Free Companion Tool for Dofus 3",
+      "description": "Meet KamaKit – The ultimate free toolkit for Dofus 3! KamaKit brings everything you need to play smarter and make more kamas in ...",
+      "channel": "KamaKit",
+      "date": "2026-12-22T18:05:08Z",
+      "url": "https://www.youtube.com/watch?v=RTvyxT_GgVA",
+      "views": 4,
       "source": "YouTube",
       "source_platform": "youtube",
-      "source_format": "short",
+      "source_format": "video",
       "source_type": "video",
-      "langue": "fr",
-      "duration_seconds": 11,
+      "langue": "en",
+      "duration_seconds": 2887,
       "detail": {
         "categorie": "Astuces kamas",
-        "resume_source": "Pas de coupure pour les fêtes ! ⚡ Retrouve Kamas, Stuffs complets, Objets et Comptes pour Dofus Unity, Retro, Touch et Wakfu ...",
+        "resume_source": "Meet KamaKit – The ultimate free toolkit for Dofus 3! KamaKit brings everything you need to play smarter and make more kamas in ...",
         "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
         "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
         "budget": "Inconnu; verifier les prix sur Dakal.",
         "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
         "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr",
+        "langue": "en",
         "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
       },
       "monocompte": false,
@@ -541,7 +623,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 75.3,
+      "score": 74.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -576,7 +658,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 70.7,
+      "score": 69.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -620,7 +702,7 @@
       "channel": "Shallo ",
       "date": "2026-12-18T13:45:30Z",
       "url": "https://www.youtube.com/watch?v=thQmOtehnCA",
-      "views": 1325,
+      "views": 1466,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -663,7 +745,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 68.0,
+      "score": 67.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -673,7 +755,7 @@
       "channel": "Noob Vétéran TV ",
       "date": "2026-12-17T17:48:08Z",
       "url": "https://www.youtube.com/watch?v=yE_0hkgOgqY",
-      "views": 543,
+      "views": 566,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -712,7 +794,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 67.5,
+      "score": 66.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -722,7 +804,7 @@
       "channel": "Milo : Dofus Forgemagie",
       "date": "2026-12-10T13:54:35Z",
       "url": "https://www.youtube.com/watch?v=ZtuZRa0qk8k",
-      "views": 4705,
+      "views": 4714,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -747,58 +829,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 66.6,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "gmH5KeFXikk",
-      "title": "11 ASTUCES KAMAS à EXPLOITER sur DOFUS 3.8 !",
-      "description": "https://pl.go-ga.me/xx6vpzen ➡️ Jouez avec Conan le Barbare et Valeria ✓ 1 - Obtenez le personnage légendaire Septimus ...",
-      "channel": "Tenmalexis",
-      "date": "2026-12-20T17:00:06Z",
-      "url": "https://www.youtube.com/watch?v=gmH5KeFXikk",
-      "views": 6055,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "fr",
-      "duration_seconds": 931,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "https://pl.go-ga.me/xx6vpzen ➡️ Jouez avec Conan le Barbare et Valeria ✓ 1 - Obtenez le personnage légendaire Septimus ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 3,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 1,
-            "examples": [
-              "Le Messi des kamas a encore frappé"
-            ]
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 66.4,
+      "score": 65.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -808,7 +839,7 @@
       "channel": "Pilougah",
       "date": "2026-12-06T15:00:06Z",
       "url": "https://www.youtube.com/watch?v=uT4F4MuelkQ",
-      "views": 3227,
+      "views": 3238,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -833,7 +864,58 @@
         "signals": {},
         "examples": []
       },
-      "score": 66.1,
+      "score": 65.4,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "gmH5KeFXikk",
+      "title": "11 ASTUCES KAMAS à EXPLOITER sur DOFUS 3.8 !",
+      "description": "https://pl.go-ga.me/xx6vpzen ➡️ Jouez avec Conan le Barbare et Valeria ✓ 1 - Obtenez le personnage légendaire Septimus ...",
+      "channel": "Tenmalexis",
+      "date": "2026-12-20T17:00:06Z",
+      "url": "https://www.youtube.com/watch?v=gmH5KeFXikk",
+      "views": 6872,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 931,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "https://pl.go-ga.me/xx6vpzen ➡️ Jouez avec Conan le Barbare et Valeria ✓ 1 - Obtenez le personnage légendaire Septimus ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 4,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 1,
+            "examples": [
+              "Le Messi des kamas a encore frappé"
+            ]
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 64.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -843,7 +925,7 @@
       "channel": "Pilougah",
       "date": "2026-12-07T16:00:26Z",
       "url": "https://www.youtube.com/shorts/AKd-7Azgdro",
-      "views": 1808,
+      "views": 1813,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -868,7 +950,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 60.1,
+      "score": 59.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -878,7 +960,7 @@
       "channel": "Chibraltar Le Veineux",
       "date": "2026-12-13T13:08:22Z",
       "url": "https://www.youtube.com/watch?v=DLr4O-QycVM",
-      "views": 3054,
+      "views": 3060,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -903,7 +985,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 58.7,
+      "score": 58.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -973,64 +1055,6 @@
         "examples": []
       },
       "score": 57
-    },
-    {
-      "id": "wW16klOS-6Y",
-      "title": "PL rapidement vos persos LVL 200 (2h30) tout en faisant FULL KAMAS ! - DOFUS 3.8",
-      "description": "PL Dofus 3.8 rentable et rapide Aujourd'hui on s'intéresse à la façon la plus optimale de monter des personnages niveau 200 sur ...",
-      "channel": "DamsShiro",
-      "date": "2026-12-17T16:00:34Z",
-      "url": "https://www.youtube.com/watch?v=wW16klOS-6Y",
-      "views": 10219,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "fr",
-      "duration_seconds": 1226,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "PL Dofus 3.8 rentable et rapide Aujourd'hui on s'intéresse à la façon la plus optimale de monter des personnages niveau 200 sur ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 9,
-        "signals": {
-          "attention": {
-            "count": 3,
-            "examples": [
-              "J'ai farm tout à l'heure, sur 1h j'étais a plutôt 9 cadeau/perso/dj (3 salles), j'ai l'impression que le boost cadeaux a été nerf Ou alors j'ai eu très peu de chance Merci pour ta vidéo !",
-              "Aún está nerf el drop de llaves en la mazmorra?"
-            ]
-          },
-          "prix": {
-            "count": 2,
-            "examples": [
-              "Purée teasing de nouvelles run kamas ! 💸💸",
-              "Le PL qui coût finalement plus chère qu’un nidas super vidéo"
-            ]
-          },
-          "confirmation": {
-            "count": 2,
-            "examples": [
-              "Merci pour la vidéo, à quand la vidéo avec la salle 4 et le boss avec la team ? :)",
-              "J'ai farm tout à l'heure, sur 1h j'étais a plutôt 9 cadeau/perso/dj (3 salles), j'ai l'impression que le boost cadeaux a été nerf Ou alors j'ai eu très peu de chance Merci pour ta vidéo !"
-            ]
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 49.7,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     }
   ],
   "notice": "DOFUS Unity/Dakal; commentaires publics indicatifs; aucune transcription ni verification de prix."
