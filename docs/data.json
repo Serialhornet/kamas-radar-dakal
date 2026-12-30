@@ -1,59 +1,24 @@
 {
   "server": "Dakal",
-  "updated_at": "2026-12-30T09:28:36.964801+00:00",
+  "updated_at": "2026-12-30T23:37:12.398728+00:00",
   "items": [
     {
-      "id": "rlObP3Qg5GQ",
-      "title": "Pourquoi farmer le tremble est extrêmement rentable sur dofus ?",
-      "description": "Le calcul de rentabilité du farm du Tremble en bûcheron sur Dofus 3 : 1 récolteur tous les 40 Trembles, 2,62 % de drop sur la ...",
+      "id": "DjsVjiBczNQ",
+      "title": "Comment gagner 500 000 kamas avec 1 seule quête sur Dofus 3 ?",
+      "description": "Une seule quête hebdo sur Dofus 3 rapporte environ 500 000 kamas chaque semaine, même en monocompte Va à la base ...",
       "channel": "Pilougah",
-      "date": "2026-12-19T15:00:06Z",
-      "url": "https://www.youtube.com/watch?v=rlObP3Qg5GQ",
-      "views": 1117,
+      "date": "2026-12-30T16:00:38Z",
+      "url": "https://www.youtube.com/watch?v=DjsVjiBczNQ",
+      "views": 2318,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
       "source_type": "video",
       "langue": "fr-FR",
-      "duration_seconds": 82,
+      "duration_seconds": 52,
       "detail": {
-        "categorie": "Farm / drop",
-        "resume_source": "Le calcul de rentabilité du farm du Tremble en bûcheron sur Dofus 3 : 1 récolteur tous les 40 Trembles, 2,62 % de drop sur la ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr-FR",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "non_analyses",
-        "analysed": 0,
-        "signals": {},
-        "examples": []
-      },
-      "score": 95.7,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "-684zn--lok",
-      "title": "Comment optimiser à 100% le drop de la sève de tremble sur dofus ? (Astuce Kamas Monocompte)",
-      "description": "Le Tremble peut te rapporter une Sève de Tremble à environ 15 millions de kamas en un seul combat sur Dofus 3 ! Dans ce guide ...",
-      "channel": "Pilougah",
-      "date": "2026-12-13T15:00:34Z",
-      "url": "https://www.youtube.com/watch?v=-684zn--lok",
-      "views": 6251,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "fr-FR",
-      "duration_seconds": 846,
-      "detail": {
-        "categorie": "Farm / drop",
-        "resume_source": "Le Tremble peut te rapporter une Sève de Tremble à environ 15 millions de kamas en un seul combat sur Dofus 3 ! Dans ce guide ...",
+        "categorie": "Astuces kamas",
+        "resume_source": "Une seule quête hebdo sur Dofus 3 rapporte environ 500 000 kamas chaque semaine, même en monocompte Va à la base ...",
         "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
         "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
         "budget": "Inconnu; verifier les prix sur Dakal.",
@@ -64,12 +29,26 @@
       },
       "monocompte": true,
       "commentaires": {
-        "status": "non_analyses",
-        "analysed": 0,
-        "signals": {},
-        "examples": []
+        "status": "echantillon",
+        "analysed": 1,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 90.6,
+      "score": 88.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -104,7 +83,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 85.0,
+      "score": 84.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -114,7 +93,7 @@
       "channel": "Tenmalexis Replay",
       "date": "2026-12-28T17:31:25Z",
       "url": "https://www.youtube.com/watch?v=t-rA5Kl-dek",
-      "views": 323,
+      "views": 377,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -153,7 +132,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 81.2,
+      "score": 80.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -163,7 +142,7 @@
       "channel": "La Patronne KamaFia",
       "date": "2026-12-14T21:43:25Z",
       "url": "https://www.youtube.com/watch?v=tk3g_iablj8",
-      "views": 85,
+      "views": 87,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -188,7 +167,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 78.7,
+      "score": 77.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -198,7 +177,7 @@
       "channel": "Tenmalexis",
       "date": "2026-12-25T17:00:33Z",
       "url": "https://www.youtube.com/watch?v=G54-XkIPM9g",
-      "views": 12930,
+      "views": 13243,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -241,7 +220,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 76.0,
+      "score": 74.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -251,7 +230,7 @@
       "channel": "Freezer",
       "date": "2026-12-27T14:00:36Z",
       "url": "https://www.youtube.com/watch?v=8Cz7RvPnox4",
-      "views": 2099,
+      "views": 2150,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -292,7 +271,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 73.7,
+      "score": 72.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -302,7 +281,7 @@
       "channel": "Omnifus",
       "date": "2026-12-23T15:30:34Z",
       "url": "https://www.youtube.com/watch?v=KfXkX2w515c",
-      "views": 617,
+      "views": 630,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -343,154 +322,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 73.3,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "npUp_lT0KYQ",
-      "title": "Así hago kamas con sueños infinitos DOFUS 3",
-      "description": "",
-      "channel": "Lobo Dofus",
-      "date": "2026-12-29T15:53:58Z",
-      "url": "https://www.youtube.com/watch?v=npUp_lT0KYQ",
-      "views": 697,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "es",
-      "duration_seconds": 1011,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Description absente.",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "es",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 2,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 73.2,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "ottBdYXmvRE",
-      "title": "HDV Dofus : 3 erreurs qui te coûtent des kamas 💸 #dofus #jeux #dofusunity",
-      "description": "Trois erreurs fréquentes à l'HDV de Dofus et comment les éviter. 1️⃣ Casser les prix au lieu de baisser d'un kama.",
-      "channel": "Omnifus",
-      "date": "2026-12-23T06:45:32Z",
-      "url": "https://www.youtube.com/watch?v=ottBdYXmvRE",
-      "views": 375,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "court",
-      "source_type": "video",
-      "langue": "fr",
-      "duration_seconds": 38,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Trois erreurs fréquentes à l'HDV de Dofus et comment les éviter. 1️⃣ Casser les prix au lieu de baisser d'un kama.",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 0,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 73.0,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "2rSa0PJv6xE",
-      "title": "Haciendo kamas en Dofus 3 mientras duermes (Buenas noches)",
-      "description": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
-      "channel": "Torrente Arcano",
-      "date": "2026-12-30T03:01:25Z",
-      "url": "https://www.youtube.com/watch?v=2rSa0PJv6xE",
-      "views": 1714,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "es-ES",
-      "duration_seconds": 4408,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "es-ES",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 10,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 72.9,
+      "score": 72.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -500,7 +332,7 @@
       "channel": "Pilougah",
       "date": "2026-12-23T19:56:53Z",
       "url": "https://www.youtube.com/watch?v=BdVLw7NuR0Q",
-      "views": 1411,
+      "views": 1431,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -539,7 +371,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 72.7,
+      "score": 71.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -549,7 +381,7 @@
       "channel": "Rocherena",
       "date": "2026-12-19T19:05:38Z",
       "url": "https://www.youtube.com/watch?v=oPFMiXbx2Ec",
-      "views": 596,
+      "views": 609,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -574,7 +406,108 @@
         "signals": {},
         "examples": []
       },
-      "score": 72.5,
+      "score": 71.6,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "npUp_lT0KYQ",
+      "title": "Así hago kamas con sueños infinitos DOFUS 3",
+      "description": "",
+      "channel": "Lobo Dofus",
+      "date": "2026-12-29T15:53:58Z",
+      "url": "https://www.youtube.com/watch?v=npUp_lT0KYQ",
+      "views": 1535,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "es",
+      "duration_seconds": 1011,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Description absente.",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "es",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 3,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 71.5,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "2rSa0PJv6xE",
+      "title": "Haciendo kamas en Dofus 3 mientras duermes (Buenas noches)",
+      "description": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
+      "channel": "Torrente Arcano",
+      "date": "2026-12-30T03:01:25Z",
+      "url": "https://www.youtube.com/watch?v=2rSa0PJv6xE",
+      "views": 4464,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "es-ES",
+      "duration_seconds": 4408,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "es-ES",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 20,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 3,
+            "examples": [
+              "Hola Torrente, Gracias por tus guias, empecé hace poco con dofus 3 y la verdad que me sirven un montón, estoy agarrandole la mano. Esperando los servidores nuevos anti-bots, es imposible subir minero actualmente, se complica también los demás ofcios de recolección. ¿Crearás personaje en un servidor monocuenta de los nuevos que salgan o en un multic",
+              "la pagina es un lujo para los hispanos, gracias a ti no hay nada que envidiarle a francia con las paginas de guias en frances e ingles"
+            ]
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 69.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -618,7 +551,7 @@
       "channel": "Pilougah",
       "date": "2026-12-22T17:14:29Z",
       "url": "https://www.youtube.com/watch?v=h-SYLX_0uf0",
-      "views": 5003,
+      "views": 5121,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -657,7 +590,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 67.5,
+      "score": 66.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -667,7 +600,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-29T17:01:09Z",
       "url": "https://www.youtube.com/watch?v=pB4q2xImGHM",
-      "views": 7484,
+      "views": 8705,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -688,7 +621,7 @@
       "monocompte": false,
       "commentaires": {
         "status": "echantillon",
-        "analysed": 19,
+        "analysed": 20,
         "signals": {
           "attention": {
             "count": 0,
@@ -697,8 +630,8 @@
           "prix": {
             "count": 2,
             "examples": [
-              "torrente y no pensastes mejor craftear con esas turmalinas y magear con las runas que haces y asi saques muchas mas kamas ?",
-              "gente si no sacan mas de 20m de kamas por hora, mejor agarren un curro"
+              "Mi pana lavando kamas en dofus jajssksjs",
+              "torrente y no pensastes mejor craftear con esas turmalinas y magear con las runas que haces y asi saques muchas mas kamas ?"
             ]
           },
           "confirmation": {
@@ -709,7 +642,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 66.5,
+      "score": 64.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -719,7 +652,7 @@
       "channel": "Tenmalexis",
       "date": "2026-12-27T17:00:23Z",
       "url": "https://www.youtube.com/watch?v=uqZF0_nK1xA",
-      "views": 5415,
+      "views": 6197,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -740,7 +673,7 @@
       "monocompte": false,
       "commentaires": {
         "status": "echantillon",
-        "analysed": 2,
+        "analysed": 3,
         "signals": {
           "attention": {
             "count": 0,
@@ -760,7 +693,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 65.6,
+      "score": 63.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -838,7 +771,7 @@
       "channel": "Noob Vétéran TV ",
       "date": "2026-12-17T17:48:08Z",
       "url": "https://www.youtube.com/watch?v=yE_0hkgOgqY",
-      "views": 654,
+      "views": 658,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -863,7 +796,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 55.4,
+      "score": 54.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -873,7 +806,7 @@
       "channel": "Milo : Dofus Forgemagie",
       "date": "2026-12-10T13:54:35Z",
       "url": "https://www.youtube.com/watch?v=ZtuZRa0qk8k",
-      "views": 4869,
+      "views": 4878,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -898,7 +831,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 54.4,
+      "score": 53.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -908,7 +841,7 @@
       "channel": "Tenmalexis",
       "date": "2026-12-20T17:00:06Z",
       "url": "https://www.youtube.com/watch?v=gmH5KeFXikk",
-      "views": 10940,
+      "views": 11117,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -949,42 +882,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 49.5,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "DLr4O-QycVM",
-      "title": "énorme ASTUCE KAMAS sur DOFUS la spéculation évènement nowel et les économies d'ingredients",
-      "description": "Bienvenue sur la chaîne !* Moi c'est Franck, passionné de gaming et particulièrement de Dofus 3.0. Sur la chaîne, tu retrouveras ...",
-      "channel": "Chibraltar Le Veineux",
-      "date": "2026-12-13T13:08:22Z",
-      "url": "https://www.youtube.com/watch?v=DLr4O-QycVM",
-      "views": 3195,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "fr-FR",
-      "duration_seconds": 1138,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Bienvenue sur la chaîne !* Moi c'est Franck, passionné de gaming et particulièrement de Dofus 3.0. Sur la chaîne, tu retrouveras ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr-FR",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "non_analyses",
-        "analysed": 0,
-        "signals": {},
-        "examples": []
-      },
-      "score": 46.5,
+      "score": 48.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     }
   ],
