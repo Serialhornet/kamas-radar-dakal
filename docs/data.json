@@ -1,7 +1,56 @@
 {
   "server": "Dakal",
-  "updated_at": "2027-01-01T09:53:36.773802+00:00",
+  "updated_at": "2027-01-01T21:22:06.939059+00:00",
   "items": [
+    {
+      "id": "6zLnEt3UAzY",
+      "title": "Tuto Frakacia DOFUS",
+      "description": "dofus #monocompte #dakal #astuce #kamas Like, abo toi et passe une tête sur Twitch !: https://www.twitch.tv/dofustrional.",
+      "channel": "Dofustrional",
+      "date": "2027-01-01T17:53:58Z",
+      "url": "https://www.youtube.com/watch?v=6zLnEt3UAzY",
+      "views": 121,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 38,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "dofus #monocompte #dakal #astuce #kamas Like, abo toi et passe une tête sur Twitch !: https://www.twitch.tv/dofustrional.",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "Mention monocompte / solo / Dakal dans la source"
+      },
+      "monocompte": true,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 0,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 90.7,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
     {
       "id": "rErnEAfwrfw",
       "title": "Les ALMANAX rentables de JANVIER 2027 #dofus #dofusunity #almanax #shorts #kamas",
@@ -9,7 +58,7 @@
       "channel": "Cardouche",
       "date": "2026-12-31T18:25:33Z",
       "url": "https://www.youtube.com/shorts/rErnEAfwrfw",
-      "views": 125,
+      "views": 228,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -48,7 +97,56 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 82.9,
+      "score": 82.1,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "kppqX1dJWmM",
+      "title": "DOFUS | AVENTURE DE ZERO EN ZOBAL - FRAKACIA EPOUSE-MOI (EP. 11)",
+      "description": "dofus #monocompte #dakal #stuffs #kamas #quêtes #zobal BONNE ANNEE A TOUS !! La santé bien sûr mais aussi et surtout ...",
+      "channel": "Dofustrional",
+      "date": "2027-01-01T18:13:56Z",
+      "url": "https://www.youtube.com/watch?v=kppqX1dJWmM",
+      "views": 16,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "fr",
+      "duration_seconds": 1257,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "dofus #monocompte #dakal #stuffs #kamas #quêtes #zobal BONNE ANNEE A TOUS !! La santé bien sûr mais aussi et surtout ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr",
+        "compatibilite_mono": "Mention monocompte / solo / Dakal dans la source"
+      },
+      "monocompte": true,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 1,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 0,
+            "examples": []
+          },
+          "confirmation": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 81.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -58,7 +156,7 @@
       "channel": "Noob Vétéran TV ",
       "date": "2026-12-31T06:00:21Z",
       "url": "https://www.youtube.com/watch?v=EzpOhVKbqfA",
-      "views": 92,
+      "views": 126,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -97,7 +195,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 82.2,
+      "score": 81.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -132,7 +230,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 81.9,
+      "score": 81.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -142,7 +240,7 @@
       "channel": "Tenmalexis Replay",
       "date": "2026-12-28T17:31:25Z",
       "url": "https://www.youtube.com/watch?v=t-rA5Kl-dek",
-      "views": 387,
+      "views": 388,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -181,7 +279,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 78.1,
+      "score": 77.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -191,7 +289,7 @@
       "channel": "Pilougah",
       "date": "2026-12-30T16:00:38Z",
       "url": "https://www.youtube.com/watch?v=DjsVjiBczNQ",
-      "views": 11382,
+      "views": 12157,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -230,7 +328,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 77.0,
+      "score": 75.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -265,7 +363,60 @@
         "signals": {},
         "examples": []
       },
-      "score": 75.7,
+      "score": 74.9,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "qfgbm0p4L0A",
+      "title": "Por fin puedo hacer 2 300 000 kamas a la semana con esta tontería en DOFUS 3",
+      "description": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
+      "channel": "Torrente Arcano",
+      "date": "2027-01-01T17:01:04Z",
+      "url": "https://www.youtube.com/watch?v=qfgbm0p4L0A",
+      "views": 1384,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "video",
+      "source_type": "video",
+      "langue": "es-ES",
+      "duration_seconds": 602,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "es-ES",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "echantillon",
+        "analysed": 7,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 1,
+            "examples": [
+              "Pensaba que cada que comprabas 1 con las kamas de hielo siempre iba a aparecer eso de estar ligadas"
+            ]
+          },
+          "confirmation": {
+            "count": 1,
+            "examples": [
+              "que bueno que quitara los ban aqui hay cradores de contenido que dicen me funciona la gente cool y los hater eso es mas fama, ojo pero siempre hay que tener cuidado porque hay hater que se pasan"
+            ]
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+      },
+      "score": 73.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -275,7 +426,7 @@
       "channel": "Tenmalexis",
       "date": "2026-12-25T17:00:33Z",
       "url": "https://www.youtube.com/watch?v=G54-XkIPM9g",
-      "views": 13724,
+      "views": 14053,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -318,7 +469,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 72.2,
+      "score": 71.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -328,7 +479,7 @@
       "channel": "Pilougah",
       "date": "2026-12-23T19:56:53Z",
       "url": "https://www.youtube.com/watch?v=BdVLw7NuR0Q",
-      "views": 1451,
+      "views": 1456,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -348,26 +499,12 @@
       },
       "monocompte": false,
       "commentaires": {
-        "status": "echantillon",
+        "status": "non_analyses",
         "analysed": 0,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+        "signals": {},
+        "examples": []
       },
-      "score": 69.7,
+      "score": 69.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -411,7 +548,7 @@
       "channel": "Lobo Dofus",
       "date": "2026-12-29T15:53:58Z",
       "url": "https://www.youtube.com/watch?v=npUp_lT0KYQ",
-      "views": 2244,
+      "views": 2338,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -450,7 +587,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 68.6,
+      "score": 67.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -460,7 +597,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-30T03:01:25Z",
       "url": "https://www.youtube.com/watch?v=2rSa0PJv6xE",
-      "views": 5597,
+      "views": 5777,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -502,7 +639,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 66.0,
+      "score": 65.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -512,7 +649,7 @@
       "channel": "Pilougah",
       "date": "2026-12-22T17:14:29Z",
       "url": "https://www.youtube.com/watch?v=h-SYLX_0uf0",
-      "views": 5211,
+      "views": 5236,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -532,26 +669,12 @@
       },
       "monocompte": false,
       "commentaires": {
-        "status": "echantillon",
+        "status": "non_analyses",
         "analysed": 0,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 0,
-            "examples": []
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+        "signals": {},
+        "examples": []
       },
-      "score": 64.2,
+      "score": 63.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -561,7 +684,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-29T17:01:09Z",
       "url": "https://www.youtube.com/watch?v=pB4q2xImGHM",
-      "views": 9436,
+      "views": 9583,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -596,14 +719,16 @@
             ]
           },
           "confirmation": {
-            "count": 0,
-            "examples": []
+            "count": 1,
+            "examples": [
+              "Cuales son las teclas para hacer lo 16:46 , no sabía que se podía hacer eso, gracias de antemano mi Kingu"
+            ]
           }
         },
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 61.5,
+      "score": 60.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -613,7 +738,7 @@
       "channel": "Tenmalexis",
       "date": "2026-12-27T17:00:23Z",
       "url": "https://www.youtube.com/watch?v=uqZF0_nK1xA",
-      "views": 6949,
+      "views": 7153,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -654,7 +779,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 61.0,
+      "score": 60.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -757,7 +882,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 52.3,
+      "score": 51.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -767,7 +892,7 @@
       "channel": "Milo : Dofus Forgemagie",
       "date": "2026-12-10T13:54:35Z",
       "url": "https://www.youtube.com/watch?v=ZtuZRa0qk8k",
-      "views": 4894,
+      "views": 4896,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -792,7 +917,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 51.4,
+      "score": 50.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -802,7 +927,7 @@
       "channel": "Tenmalexis",
       "date": "2026-12-20T17:00:06Z",
       "url": "https://www.youtube.com/watch?v=gmH5KeFXikk",
-      "views": 11381,
+      "views": 11480,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -822,28 +947,12 @@
       },
       "monocompte": false,
       "commentaires": {
-        "status": "echantillon",
-        "analysed": 4,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 1,
-            "examples": [
-              "Le Messi des kamas a encore frappé"
-            ]
-          },
-          "confirmation": {
-            "count": 0,
-            "examples": []
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
       },
-      "score": 46.1,
+      "score": 45.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     }
   ],
