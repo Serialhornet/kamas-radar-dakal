@@ -1,6 +1,6 @@
 {
   "server": "Dakal",
-  "updated_at": "2027-01-01T21:22:06.939059+00:00",
+  "updated_at": "2027-01-02T09:16:56.433616+00:00",
   "items": [
     {
       "id": "6zLnEt3UAzY",
@@ -9,7 +9,7 @@
       "channel": "Dofustrional",
       "date": "2027-01-01T17:53:58Z",
       "url": "https://www.youtube.com/watch?v=6zLnEt3UAzY",
-      "views": 121,
+      "views": 226,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -48,7 +48,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 90.7,
+      "score": 89.8,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -58,7 +58,7 @@
       "channel": "Cardouche",
       "date": "2026-12-31T18:25:33Z",
       "url": "https://www.youtube.com/shorts/rErnEAfwrfw",
-      "views": 228,
+      "views": 293,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "short",
@@ -97,7 +97,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 82.1,
+      "score": 81.3,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -107,7 +107,7 @@
       "channel": "Dofustrional",
       "date": "2027-01-01T18:13:56Z",
       "url": "https://www.youtube.com/watch?v=kppqX1dJWmM",
-      "views": 16,
+      "views": 58,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -146,7 +146,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 81.8,
+      "score": 81.0,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -156,7 +156,7 @@
       "channel": "Noob Vétéran TV ",
       "date": "2026-12-31T06:00:21Z",
       "url": "https://www.youtube.com/watch?v=EzpOhVKbqfA",
-      "views": 126,
+      "views": 140,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -195,7 +195,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 81.4,
+      "score": 80.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -230,7 +230,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 81.2,
+      "score": 80.5,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -240,7 +240,7 @@
       "channel": "Tenmalexis Replay",
       "date": "2026-12-28T17:31:25Z",
       "url": "https://www.youtube.com/watch?v=t-rA5Kl-dek",
-      "views": 388,
+      "views": 390,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -279,7 +279,42 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 77.4,
+      "score": 76.6,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
+      "id": "tk3g_iablj8",
+      "title": "1M de KAMAS : Dakal 0,72 €, Brial 0,43 €",
+      "description": "Prix médian du million de kamas sur Dofus Unity, relevé le 14/12/2026 à 22 h 19 : Dakal 0,72 €, Draconiros 0,71 €, Kourial 0,70 € ...",
+      "channel": "La Patronne KamaFia",
+      "date": "2026-12-14T21:43:25Z",
+      "url": "https://www.youtube.com/watch?v=tk3g_iablj8",
+      "views": 91,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "fr-FR",
+      "duration_seconds": 27,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Prix médian du million de kamas sur Dofus Unity, relevé le 14/12/2026 à 22 h 19 : Dakal 0,72 €, Draconiros 0,71 €, Kourial 0,70 € ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr-FR",
+        "compatibilite_mono": "Mention monocompte / solo / Dakal dans la source"
+      },
+      "monocompte": true,
+      "commentaires": {
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
+      },
+      "score": 74.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -289,7 +324,7 @@
       "channel": "Pilougah",
       "date": "2026-12-30T16:00:38Z",
       "url": "https://www.youtube.com/watch?v=DjsVjiBczNQ",
-      "views": 12157,
+      "views": 13359,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -328,95 +363,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 75.5,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "tk3g_iablj8",
-      "title": "1M de KAMAS : Dakal 0,72 €, Brial 0,43 €",
-      "description": "Prix médian du million de kamas sur Dofus Unity, relevé le 14/12/2026 à 22 h 19 : Dakal 0,72 €, Draconiros 0,71 €, Kourial 0,70 € ...",
-      "channel": "La Patronne KamaFia",
-      "date": "2026-12-14T21:43:25Z",
-      "url": "https://www.youtube.com/watch?v=tk3g_iablj8",
-      "views": 87,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "court",
-      "source_type": "video",
-      "langue": "fr-FR",
-      "duration_seconds": 27,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Prix médian du million de kamas sur Dofus Unity, relevé le 14/12/2026 à 22 h 19 : Dakal 0,72 €, Draconiros 0,71 €, Kourial 0,70 € ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr-FR",
-        "compatibilite_mono": "Mention monocompte / solo / Dakal dans la source"
-      },
-      "monocompte": true,
-      "commentaires": {
-        "status": "non_analyses",
-        "analysed": 0,
-        "signals": {},
-        "examples": []
-      },
-      "score": 74.9,
-      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
-    },
-    {
-      "id": "qfgbm0p4L0A",
-      "title": "Por fin puedo hacer 2 300 000 kamas a la semana con esta tontería en DOFUS 3",
-      "description": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
-      "channel": "Torrente Arcano",
-      "date": "2027-01-01T17:01:04Z",
-      "url": "https://www.youtube.com/watch?v=qfgbm0p4L0A",
-      "views": 1384,
-      "source": "YouTube",
-      "source_platform": "youtube",
-      "source_format": "video",
-      "source_type": "video",
-      "langue": "es-ES",
-      "duration_seconds": 602,
-      "detail": {
-        "categorie": "Astuces kamas",
-        "resume_source": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
-        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
-        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
-        "budget": "Inconnu; verifier les prix sur Dakal.",
-        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
-        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "es-ES",
-        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
-      },
-      "monocompte": false,
-      "commentaires": {
-        "status": "echantillon",
-        "analysed": 7,
-        "signals": {
-          "attention": {
-            "count": 0,
-            "examples": []
-          },
-          "prix": {
-            "count": 1,
-            "examples": [
-              "Pensaba que cada que comprabas 1 con las kamas de hielo siempre iba a aparecer eso de estar ligadas"
-            ]
-          },
-          "confirmation": {
-            "count": 1,
-            "examples": [
-              "que bueno que quitara los ban aqui hay cradores de contenido que dicen me funciona la gente cool y los hater eso es mas fama, ojo pero siempre hay que tener cuidado porque hay hater que se pasan"
-            ]
-          }
-        },
-        "examples": [],
-        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
-      },
-      "score": 73.3,
+      "score": 73.6,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -426,7 +373,7 @@
       "channel": "Tenmalexis",
       "date": "2026-12-25T17:00:33Z",
       "url": "https://www.youtube.com/watch?v=G54-XkIPM9g",
-      "views": 14053,
+      "views": 14289,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -469,42 +416,60 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 71.2,
+      "score": 70.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
-      "id": "BdVLw7NuR0Q",
-      "title": "La quête journalière ultime à faire à n'importe quel niveau sur dofus !",
-      "description": "Chaque jour sur Dofus 3, la quête « Bien velu, c'est Kerubim » te rapporte 10 poils de Kerubim, soit environ 40 000 kamas, sans ...",
-      "channel": "Pilougah",
-      "date": "2026-12-23T19:56:53Z",
-      "url": "https://www.youtube.com/watch?v=BdVLw7NuR0Q",
-      "views": 1456,
+      "id": "qfgbm0p4L0A",
+      "title": "Por fin puedo hacer 2 300 000 kamas a la semana con esta tontería en DOFUS 3",
+      "description": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
+      "channel": "Torrente Arcano",
+      "date": "2027-01-01T17:01:04Z",
+      "url": "https://www.youtube.com/watch?v=qfgbm0p4L0A",
+      "views": 3834,
       "source": "YouTube",
       "source_platform": "youtube",
-      "source_format": "court",
+      "source_format": "video",
       "source_type": "video",
-      "langue": "fr-FR",
-      "duration_seconds": 46,
+      "langue": "es-ES",
+      "duration_seconds": 602,
       "detail": {
         "categorie": "Astuces kamas",
-        "resume_source": "Chaque jour sur Dofus 3, la quête « Bien velu, c'est Kerubim » te rapporte 10 poils de Kerubim, soit environ 40 000 kamas, sans ...",
+        "resume_source": "Suscríbete para más vídeos mi rey! PÁGINA WEB: https://www.torrentearcano.com/ YOUTUBE: ...",
         "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
         "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
         "budget": "Inconnu; verifier les prix sur Dakal.",
         "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
         "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
-        "langue": "fr-FR",
+        "langue": "es-ES",
         "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
       },
       "monocompte": false,
       "commentaires": {
-        "status": "non_analyses",
-        "analysed": 0,
-        "signals": {},
-        "examples": []
+        "status": "echantillon",
+        "analysed": 8,
+        "signals": {
+          "attention": {
+            "count": 0,
+            "examples": []
+          },
+          "prix": {
+            "count": 1,
+            "examples": [
+              "Pensaba que cada que comprabas 1 con las kamas de hielo siempre iba a aparecer eso de estar ligadas"
+            ]
+          },
+          "confirmation": {
+            "count": 1,
+            "examples": [
+              "que bueno que quitara los ban aqui hay cradores de contenido que dicen me funciona la gente cool y los hater eso es mas fama, ojo pero siempre hay que tener cuidado porque hay hater que se pasan"
+            ]
+          }
+        },
+        "examples": [],
+        "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 69.0,
+      "score": 70.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -542,13 +507,48 @@
       "score": 69
     },
     {
+      "id": "BdVLw7NuR0Q",
+      "title": "La quête journalière ultime à faire à n'importe quel niveau sur dofus !",
+      "description": "Chaque jour sur Dofus 3, la quête « Bien velu, c'est Kerubim » te rapporte 10 poils de Kerubim, soit environ 40 000 kamas, sans ...",
+      "channel": "Pilougah",
+      "date": "2026-12-23T19:56:53Z",
+      "url": "https://www.youtube.com/watch?v=BdVLw7NuR0Q",
+      "views": 1465,
+      "source": "YouTube",
+      "source_platform": "youtube",
+      "source_format": "court",
+      "source_type": "video",
+      "langue": "fr-FR",
+      "duration_seconds": 46,
+      "detail": {
+        "categorie": "Astuces kamas",
+        "resume_source": "Chaque jour sur Dofus 3, la quête « Bien velu, c'est Kerubim » te rapporte 10 poils de Kerubim, soit environ 40 000 kamas, sans ...",
+        "methode": "Non verifiee : la transcription de la video n'est pas disponible par cette API.",
+        "prerequis": "A verifier : niveau, metiers, materiel et acces a la zone.",
+        "budget": "Inconnu; verifier les prix sur Dakal.",
+        "rentabilite": "Non calculee; donnees du marche Dakal manquantes.",
+        "fiabilite": "Fiche descriptive basee sur les metadonnees; pas une analyse du contenu integral.",
+        "langue": "fr-FR",
+        "compatibilite_mono": "A verifier : pas de mention explicite du monocompte"
+      },
+      "monocompte": false,
+      "commentaires": {
+        "status": "non_analyses",
+        "analysed": 0,
+        "signals": {},
+        "examples": []
+      },
+      "score": 68.2,
+      "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
+    },
+    {
       "id": "npUp_lT0KYQ",
       "title": "Así hago kamas con sueños infinitos DOFUS 3",
       "description": "",
       "channel": "Lobo Dofus",
       "date": "2026-12-29T15:53:58Z",
       "url": "https://www.youtube.com/watch?v=npUp_lT0KYQ",
-      "views": 2338,
+      "views": 2521,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -587,7 +587,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 67.8,
+      "score": 66.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -597,7 +597,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-30T03:01:25Z",
       "url": "https://www.youtube.com/watch?v=2rSa0PJv6xE",
-      "views": 5777,
+      "views": 6011,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -632,14 +632,14 @@
             "count": 3,
             "examples": [
               "Hola Torrente, Gracias por tus guias, empecé hace poco con dofus 3 y la verdad que me sirven un montón, estoy agarrandole la mano. Esperando los servidores nuevos anti-bots, es imposible subir minero actualmente, se complica también los demás ofcios de recolección. ¿Crearás personaje en un servidor monocuenta de los nuevos que salgan o en un multic",
-              "la pagina es un lujo para los hispanos, gracias a ti no hay nada que envidiarle a francia con las paginas de guias en frances e ingles"
+              "Hola torre, que buen video, gracias"
             ]
           }
         },
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 65.1,
+      "score": 64.1,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -649,7 +649,7 @@
       "channel": "Pilougah",
       "date": "2026-12-22T17:14:29Z",
       "url": "https://www.youtube.com/watch?v=h-SYLX_0uf0",
-      "views": 5236,
+      "views": 5251,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "court",
@@ -674,7 +674,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 63.5,
+      "score": 62.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -684,7 +684,7 @@
       "channel": "Torrente Arcano",
       "date": "2026-12-29T17:01:09Z",
       "url": "https://www.youtube.com/watch?v=pB4q2xImGHM",
-      "views": 9583,
+      "views": 9785,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -728,7 +728,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 60.6,
+      "score": 59.7,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -738,7 +738,7 @@
       "channel": "Tenmalexis",
       "date": "2026-12-27T17:00:23Z",
       "url": "https://www.youtube.com/watch?v=uqZF0_nK1xA",
-      "views": 7153,
+      "views": 7319,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -779,7 +779,7 @@
         "examples": [],
         "notice": "Commentaires publics non verifies; echantillon limite. Pas de traduction automatique."
       },
-      "score": 60.1,
+      "score": 59.2,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -857,7 +857,7 @@
       "channel": "Noob Vétéran TV ",
       "date": "2026-12-17T17:48:08Z",
       "url": "https://www.youtube.com/watch?v=yE_0hkgOgqY",
-      "views": 674,
+      "views": 676,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -882,7 +882,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 51.6,
+      "score": 50.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -892,7 +892,7 @@
       "channel": "Milo : Dofus Forgemagie",
       "date": "2026-12-10T13:54:35Z",
       "url": "https://www.youtube.com/watch?v=ZtuZRa0qk8k",
-      "views": 4896,
+      "views": 4903,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -917,7 +917,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 50.6,
+      "score": 49.9,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     },
     {
@@ -927,7 +927,7 @@
       "channel": "Tenmalexis",
       "date": "2026-12-20T17:00:06Z",
       "url": "https://www.youtube.com/watch?v=gmH5KeFXikk",
-      "views": 11480,
+      "views": 11626,
       "source": "YouTube",
       "source_platform": "youtube",
       "source_format": "video",
@@ -952,7 +952,7 @@
         "signals": {},
         "examples": []
       },
-      "score": 45.2,
+      "score": 44.4,
       "fiche_fr": "Resume descriptif en francais; aucune transcription verifiee."
     }
   ],
